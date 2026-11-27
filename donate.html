@@ -97,6 +97,7 @@
   <div class="header-divider"></div>
 </div>
 
+<div style="background:var(--gold,#c8a96e);text-align:center;padding:.9rem 1rem;font-size:.9rem;"><a href="givingtuesday" style="color:var(--navy,#0e1b2e);text-decoration:none;font-weight:600;">GivingTuesday is December 1. See what this year&rsquo;s gifts will build &rarr;</a></div>
 <!-- CAPITAL CAMPAIGN: the figures below are the fallback; the bar refreshes itself from /.netlify/functions/campaign-total -->
 <section class="campaign on-light" id="campaign">
   <div class="campaign-inner reveal">
@@ -447,6 +448,6 @@ c.querySelector('.campaign-fill').style.setProperty('--pct',p.toFixed(1)+'%');
 var st=c.querySelectorAll('.campaign-steps li');[.25,.5,.75].forEach(function(k,i){if(st[i])st[i].textContent=f(d.goal*k);});
 c.querySelector('.campaign-left').textContent=d.raised>=d.goal?'Goal reached. Thank you!':f(d.goal-d.raised)+' to go. '+Math.round(p)+'% of the goal is in hand.';}).catch(function(){});})();
 </script>
-<script src="main.js?v=20261005"></script>
+<script src="main.js?v=20261127"></script>
 </body>
 </html>

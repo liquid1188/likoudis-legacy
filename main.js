@@ -151,9 +151,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── 6. EBGS PROMO / GIVE POPUP ── */
   (function () {
-    var LS = 'llf_ebgs_promo_v1';   // cross-session suppression
-    var SS = 'llf_promo_shown';     // once per browsing session
     var now = Date.now(), DAY = 864e5;
+    // GivingTuesday 2026: Nov 27 through Dec 2 (Eastern), the popup points to /givingtuesday instead.
+    var GT = now >= Date.parse('2026-11-27T05:00:00Z') && now < Date.parse('2026-12-03T05:00:00Z');
+    if (GT && /givingtuesday/.test(location.pathname)) return;
+    var LS = GT ? 'llf_gt26_promo' : 'llf_ebgs_promo_v1';   // cross-session suppression
+    var SS = GT ? 'llf_gt26_shown' : 'llf_promo_shown';     // once per browsing session
 
     try {
       var rec = JSON.parse(localStorage.getItem(LS) || 'null');
@@ -169,8 +172,24 @@ document.addEventListener('DOMContentLoaded', () => {
     overlay.className = 'llf-promo-overlay';
     overlay.setAttribute('role', 'dialog');
     overlay.setAttribute('aria-modal', 'true');
-    overlay.setAttribute('aria-label', 'Ending the Byzantine Greek Schism');
-    overlay.innerHTML =
+    overlay.setAttribute('aria-label', GT ? 'GivingTuesday at the Likoudis Legacy Foundation' : 'Ending the Byzantine Greek Schism');
+    overlay.innerHTML = GT ?
+      '<div class="llf-promo-card" role="document">' +
+        '<button class="llf-promo-close" aria-label="Close">\u00D7</button>' +
+        '<div class="llf-promo-media">' +
+          '<img src="/images/kydones-portrait.jpg" alt="Demetrios Kydones" loading="lazy">' +
+        '</div>' +
+        '<div class="llf-promo-body">' +
+          '<p class="llf-promo-eyebrow">GivingTuesday \u00B7 December 1</p>' +
+          '<h3 class="llf-promo-title">Help us raise $5,000</h3>' +
+          '<p class="llf-promo-sub">To launch The Kydones Review, fund research micro-grants, and build the Fellows Program.</p>' +
+          '<div class="llf-promo-actions">' +
+            '<a class="llf-promo-btn llf-promo-btn-gold" href="/givingtuesday">See the Campaign</a>' +
+            '<a class="llf-promo-btn llf-promo-btn-navy" href="https://donate.stripe.com/8x200beyMgHugS84Xla3u00?client_reference_id=givingtuesday-2026" target="_blank" rel="noopener">Give Now</a>' +
+          '</div>' +
+          '<button class="llf-promo-later">Maybe later</button>' +
+        '</div>' +
+      '</div>' :
       '<div class="llf-promo-card" role="document">' +
         '<button class="llf-promo-close" aria-label="Close">\u00D7</button>' +
         '<div class="llf-promo-media">' +
