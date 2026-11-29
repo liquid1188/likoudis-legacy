@@ -640,3 +640,7 @@ footer{margin-bottom:0}
 .view-toggle[hidden]{display:none}
 /* no dark blue links on dark grounds, Nov 29 2026 */
 .on-dark p a:not([class]),.on-dark li a:not([class]),.on-dark dd a:not([class]),[style*="background:var(--navy"] p a:not([class]){color:var(--gold)!important;text-decoration:underline;text-underline-offset:3px}
+/* smoother rotated covers, Nov 29 2026 */
+.lib-fan img,.pc-books img{backface-visibility:hidden;-webkit-backface-visibility:hidden;outline:1px solid transparent;image-rendering:auto;transform-style:preserve-3d}
+.lib-fan .f-l{transform:rotate(-7deg) translateZ(0)}
+.lib-fan .f-r{transform:rotate(7deg) translateZ(0)}
