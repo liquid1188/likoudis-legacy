@@ -1588,3 +1588,5 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .kyd-facts div{grid-template-columns:1fr!important;gap:.3rem!important;padding:.85rem 0!important}
 .kyd-ctas{margin-top:1.4rem!important;align-items:center}
 }
+.rc-cap{font-size:clamp(1rem,4.9cqi,1.2rem)!important;color:#ead9b0!important;line-height:1.35!important}
+.rc-in{gap:.85rem!important}
