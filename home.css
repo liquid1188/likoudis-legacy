@@ -1625,3 +1625,7 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .why-photo{margin:0 0 1.6rem!important}
 .why-about{margin-top:2rem;padding-top:1.75rem;border-top:1px solid rgba(200,169,110,.45);color:var(--muted);line-height:1.85}
 .why-more{margin-top:1.5rem}
+.kyd-give{margin:1rem 0 0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.kyd-give a{color:#8a6d3b;text-decoration:none;border-bottom:1px solid rgba(138,109,59,.4);padding-bottom:2px}
+.kyd-give a:hover{color:var(--navy);border-color:var(--navy)}
+@media(max-width:900px){.kyd-give{grid-column:1/-1;text-align:center}}
