@@ -604,3 +604,8 @@ footer { padding: 3rem 2rem 1.75rem; }
   .footer-col ul a { font-size: 0.76rem; }
   .footer-bottom { flex-direction: column; text-align: center; gap: 0.9rem; }
 }
+
+/* footer balance, Nov 29 2026 */
+.nowrap{white-space:nowrap}
+.footer-col{justify-self:center}
+@media (max-width:900px){.footer-inner{grid-template-columns:repeat(3,minmax(0,1fr))!important}.footer-col{justify-self:stretch;text-align:center}.footer-bottom p{line-height:1.7}}

@@ -64,7 +64,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=20261105b">
+<link rel="stylesheet" href="style.css?v=20261129a">
 <style>
   /* Prevent horizontal scroll on mobile */
   html {
@@ -1144,6 +1144,99 @@
   @media (max-width:820px){.kyd-inner{grid-template-columns:1fr;gap:2.5rem}.kyd-fig{max-width:340px;margin:0 auto}.kyd-feat{padding:4.5rem 1.5rem}}
 </style>
 
+<style>
+/* ─── Homepage refinements, November 29, 2026 ─── */
+.hero .hero-sub{font-size:clamp(1.15rem,2.2vw,1.5rem);color:rgba(244,237,224,.8);margin-bottom:1rem}
+.hero .hero-motto{font-size:clamp(1.05rem,1.6vw,1.3rem);opacity:.95;margin-bottom:2.25rem}
+@media(max-width:768px){.hero .hero-sub{font-size:1.02rem;letter-spacing:.02em;margin-bottom:.75rem}.hero .hero-motto{font-size:.98rem;margin:0 0 1.25rem}.hero .hero-buttons{margin-top:.5rem}}
+
+.kyd-feat{padding:4.75rem 2rem}
+@media(min-width:821px){.kyd-inner{grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:3.5rem}.kyd-fig{max-width:300px;justify-self:end}}
+.kyd-status{letter-spacing:.16em}
+@media(max-width:820px){.kyd-feat{padding:3.5rem 1.5rem}.kyd-fig{max-width:190px;justify-self:center}.kyd-inner{gap:1.75rem}}
+
+.project-card{padding:0 0 2.25rem;overflow:hidden}
+.project-card h3,.project-card p,.project-card .project-tag{margin-left:2rem;margin-right:2rem}
+.pc-img{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0b1626;border-bottom:1px solid rgba(200,169,110,.25)}
+.pc-img img{display:block;width:100%;height:100%;object-fit:cover;opacity:.9;transition:transform .4s,opacity .3s}
+.project-card:hover .pc-img img{transform:scale(1.03);opacity:1}
+.pc-books{display:flex;align-items:flex-end;justify-content:center;gap:.6rem;padding:1.1rem 1rem 0;background:linear-gradient(180deg,#132339,#0b1626)}
+.pc-books img{width:auto;height:88%;object-fit:contain;box-shadow:0 10px 20px -8px rgba(0,0,0,.7)}
+.pc-books img:nth-child(2){height:100%}
+.project-card h3{font-size:1.5rem}
+.project-card p{font-size:.92rem}
+@media(max-width:768px){.projects-grid{grid-template-columns:1fr!important;gap:1rem!important}.project-card{padding:0 0 1.75rem!important}.project-card h3,.project-card p,.project-card .project-tag{margin-left:1.25rem;margin-right:1.25rem}}
+
+.lib-books{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3.5rem;align-items:center;text-decoration:none!important;color:var(--navy)!important;padding:2.5rem 2.5rem 2.75rem;background:var(--cream);border:1px solid rgba(200,169,110,.35)}
+.lib-fan{position:relative;display:block;height:clamp(260px,30vw,360px)}
+.lib-fan img{position:absolute;bottom:0;height:86%;width:auto;max-width:none;box-shadow:0 22px 40px -22px rgba(13,27,42,.7);transition:transform .3s}
+.lib-fan .f-c{left:50%;height:100%;transform:translateX(-50%);z-index:3}
+.lib-fan .f-l{left:0;transform:rotate(-7deg);transform-origin:bottom right;z-index:1}
+.lib-fan .f-r{right:0;transform:rotate(7deg);transform-origin:bottom left;z-index:2}
+.lib-books:hover .f-c,.lib-books:focus-visible .f-c{transform:translateX(-50%) translateY(-6px)}
+.lib-books strong{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2rem,3.2vw,2.7rem);line-height:1.06}
+.lib-books .lib-d{font-size:1.05rem}
+.lib-arch{margin-top:3.5rem}
+.lib-arch-k{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink,#866628);margin:0 0 1rem;font-weight:600}
+.lib-arch .lib-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;border:0}
+.lib-arch .lib-index li{border:1px solid rgba(13,27,42,.14);border-top:3px solid var(--gold);background:#fff}
+.lib-arch .lib-index a{padding:1.3rem 1.25rem 1.4rem;height:100%}
+.lib-arch .lib-index strong{font-size:1.45rem}
+.lib-arch .lib-index span{font-size:.9rem}
+@media(max-width:900px){.lib-books{grid-template-columns:1fr;gap:2rem;padding:2rem 1.25rem 2.25rem;text-align:center}.lib-fan{height:250px;max-width:340px;width:100%;margin:0 auto}.lib-arch .lib-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.lib-arch .lib-index a{padding:1.1rem 1rem}.lib-arch .lib-index strong{font-size:1.3rem}.lib-arch .lib-index span{font-size:.86rem}}
+
+.lead-n{font-size:1.3rem}
+.lead-r{font-size:.9rem;color:#5c564a}
+.lead-k{font-size:.74rem}
+.lead-more{text-align:center;margin:2.5rem 0 0}
+.lead-btn{display:inline-block;color:var(--navy)!important;border-color:var(--navy)!important}
+.lead-btn:hover{background:var(--navy);color:var(--cream)!important}
+@media(max-width:600px){.lead-n{font-size:1.15rem}.lead-r{font-size:.84rem}}
+
+.latest{background:#fff!important;border-top:1px solid rgba(200,169,110,.5)}
+
+.lb-head{flex-direction:column;align-items:center;gap:.5rem}
+.lb-head p{font-size:1rem;max-width:44rem}
+.lb-find{display:inline-block;margin-top:.35rem;white-space:nowrap}
+.lb-track{gap:2rem;animation-duration:55s}
+.lb-band.rev .lb-track{animation-duration:65s}
+.lb-track li{width:104px}
+.lb-track img{height:46px;max-width:104px}
+@media(max-width:700px){.lb-track{gap:1.1rem;animation-duration:40s}.lb-band.rev .lb-track{animation-duration:48s}.lb-track li{width:78px}.lb-track img{height:36px;max-width:78px}.lb-track span{font-size:.62rem}}
+
+.patrons-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.patron-join{justify-content:center;background:transparent!important;border:1px dashed rgba(200,169,110,.6)!important}
+.patron-join .patron-name{color:var(--cream)!important}
+.patron-plus{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:2rem;line-height:1}
+@media(max-width:1000px){.patrons-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:560px){.patrons-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+.give-cta{padding:4.5rem 1.5rem}
+.give-wrap{max-width:760px;margin:0 auto;text-align:center;color:var(--navy)}
+.give-wrap .section-label{display:block}
+.give-wrap .section-title{color:var(--navy)!important;text-wrap:balance}
+.give-cta .give-lede{color:var(--navy);opacity:.85;font-size:1.08rem;line-height:1.7;margin:1rem auto 2rem;max-width:40rem}
+.give-wrap .give-methods{display:flex!important;justify-content:center;gap:1.75rem!important;flex-wrap:nowrap}
+.give-wrap .give-method{width:84px}
+.give-wrap .give-method-circle{width:72px;height:72px}
+.give-main{display:inline-block;margin-top:2rem}
+.give-cta .give-fine{font-size:.86rem;color:var(--muted);line-height:1.6;margin:1.5rem auto 0;max-width:36rem}
+.give-fine a{color:var(--navy)}
+
+.gift-note{position:fixed;left:1.25rem;bottom:1.25rem;z-index:150;display:flex;align-items:center;gap:.8rem;max-width:min(380px,calc(100vw - 5.5rem));padding:.75rem .6rem .75rem 1rem;background:var(--ivory,#faf7f2);color:var(--navy);border:1px solid rgba(200,169,110,.6);border-left:3px solid var(--gold);box-shadow:0 14px 34px -14px rgba(13,27,42,.45);opacity:0;transform:translateY(10px);transition:opacity .35s,transform .35s}
+.gift-note[hidden]{display:none}
+.gift-note.on{opacity:1;transform:none}
+.gn-mark{color:var(--gold);font-size:1.1rem}
+.gn-text{display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.gn-text strong{font-family:'Cormorant Garamond',serif;font-size:1.08rem;font-weight:600}
+.gn-text span{font-size:.78rem;color:var(--muted)}
+.gn-give{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);border:1px solid var(--navy);padding:.45rem .7rem;text-decoration:none;white-space:nowrap}
+.gn-give:hover{background:var(--navy);color:var(--cream)}
+.gn-x{background:none;border:0;color:var(--muted);font-size:1.3rem;width:32px;height:32px;cursor:pointer;line-height:1}
+@media(max-width:600px){.gift-note{left:.75rem;bottom:.75rem;gap:.55rem}.gn-text strong{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.gift-note{transition:none;transform:none}}
+</style>
+
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NAV -->
@@ -1171,11 +1264,10 @@
   <p class="hero-sub">Catholic-Orthodox Scholarship &amp; Christian Unity</p>
   <p class="hero-motto">In Illo Uno Unum — In the One, we are one.</p>
   <div class="hero-buttons">
-    <a href="donate" class="btn-primary">Support the Foundation</a>
+    <a href="donate" class="btn-primary">Make a Gift to the Foundation</a>
     <a href="about" class="btn-outline" style="color:var(--cream);border-color:rgba(200,169,110,0.5);">About the Foundation</a>
   </div>
 </section>
-<div class="section-ornament on-navy"><span>✦</span></div>
 
 
 <section class="kyd-feat on-light" aria-labelledby="kyd-h">
@@ -1184,7 +1276,7 @@
     <div class="kyd-copy reveal reveal-delay-1">
       <span class="section-label">The Foundation&rsquo;s Journal</span>
       <h2 id="kyd-h" class="kyd-title">The Kydones Review</h2>
-      <p class="kyd-status">Inaugural issue in preparation · Submissions open</p>
+      <p class="kyd-status">Submissions open</p>
       <p>A journal of Catholic theology, ecumenism, and patristics, named for the Byzantine statesman and theologian Demetrios Kydones, who translated Thomas Aquinas into Greek and worked for the reunion of East and West.</p>
       <p>The Review publishes original articles and book reviews on Christian unity, ecclesiology, and the shared inheritance of the Catholic and Orthodox Churches.</p>
       <dl class="kyd-facts"><div><dt>Inaugural issue</dt><dd>Christian Unity in a Fragmented Age</dd></div><div><dt>Foreword</dt><dd>Archbishop Flavio Pace, Secretary of the Dicastery for Promoting Christian Unity</dd></div></dl> <div class="kyd-ctas"><a href="kydones" class="btn-primary">About the Journal</a><a href="kydones#submit" class="btn-ghost">Submission Guidelines</a></div>
@@ -1199,19 +1291,19 @@
     </div>
     <div class="projects-grid">
       <a href="events" class="project-card reveal">
-        
+        <span class="pc-img"><img src="images/ol-conference-icon.jpg" alt="" loading="lazy" style="object-position:50% 62%"></span>
         <h3>Conferences &amp; Events</h3>
         <p>Lectures, the Reading Circle, and participation in gatherings on Catholic-Orthodox dialogue, including the 30th Orientale Lumen Conference (July 2026).</p>
         <span class="project-tag">Events &middot; Ongoing</span>
       </a>
       <a href="books" class="project-card reveal reveal-delay-1">
-        
+        <span class="pc-img pc-books"><img src="images/book-divine-mosaic.jpg" alt="" loading="lazy"><img src="images/book-ending-schism.jpg" alt="" loading="lazy"><img src="images/book-scholars-sacred.jpg" alt="" loading="lazy"></span>
         <h3>Books &amp; Editions</h3>
         <p>New editions of James Likoudis's works, including <em>Ending the Byzantine Greek Schism</em> with a foreword by Scott Hahn, and new titles from the Foundation.</p>
         <span class="project-tag">Publications &middot; In print</span>
       </a>
       <a href="https://traditionandrenewal.substack.com" class="project-card reveal reveal-delay-2" target="_blank">
-        
+        <span class="pc-img"><img src="images/andrew-likoudis.jpg" alt="" loading="lazy" style="object-position:50% 30%"></span>
         <h3>Tradition & Renewal</h3>
         <p>Andrew Likoudis's Substack on the Church's living tradition and reform, with Foundation news and updates.</p>
         <span class="project-tag">Newsletter &middot; Publishing now</span>
@@ -1219,10 +1311,26 @@
     </div>
   </div>
 </section>
-<div class="section-ornament on-navy"><span>✦</span></div>
 
 
-<section class="lib-home on-light" aria-labelledby="lib-h"> <div class="lib-inner"> <div class="lib-head reveal"><span class="section-label">Publications &amp; Research</span><h2 id="lib-h" class="section-title">The Library</h2><p>Books, essays, recordings, and photographs from the work of James Likoudis and the Foundation.</p></div> <div class="lib-grid"> <a class="lib-feature reveal" href="books"><img src="images/book-ending-schism.jpg" alt="Ending the Byzantine Greek Schism, front cover" width="878" height="1329" loading="lazy"><span class="lib-ft"><span class="lib-k">Books &amp; Editions</span><strong>Ending the Byzantine Greek Schism</strong><span class="lib-d">By James Likoudis. A new edition, with a foreword by Scott Hahn.</span><span class="lib-go">Browse the works of James Likoudis &rarr;</span></span></a> <ul class="lib-index reveal reveal-delay-1"> <li><a href="essays"><strong>Essay Archive</strong><span>Scholarly essays and commentary on ecumenism, Vatican II, Catholic tradition, and theological renewal.</span></a></li> <li><a href="videos"><strong>Video Archive</strong><span>The collected lectures, debates, and interviews of Dr. James Likoudis.</span></a></li> <li><a href="photos"><strong>Photo Archive</strong><span>Historical photographs from the life and apostolate of James Likoudis.</span></a></li> <li><a href="resources"><strong>Research Resources</strong><span>Reader&rsquo;s guides, archives, and study resources.</span></a></li> </ul> </div> </div> </section>
+<section class="lib-home on-light" aria-labelledby="lib-h">
+ <div class="lib-inner">
+  <div class="lib-head reveal"><span class="section-label">Publications &amp; Research</span><h2 id="lib-h" class="section-title">The Library</h2><p>Books, essays, recordings, and photographs from the work of James Likoudis and the Foundation.</p></div>
+  <a class="lib-books reveal" href="books">
+   <span class="lib-fan" aria-hidden="true"><img class="f-l" src="images/book-divine-primacy.jpg" alt="" width="517" height="800" loading="lazy"><img class="f-r" src="images/thepopethecouncilthemass.jpg" alt="" width="384" height="600" loading="lazy"><img class="f-c" src="images/book-ending-schism.jpg" alt="" width="878" height="1329" loading="lazy"></span>
+   <span class="lib-ft"><span class="lib-k">Books &amp; Editions</span><strong>The works of James Likoudis, back in print</strong><span class="lib-d">New editions include <em>Ending the Byzantine Greek Schism</em>, with a foreword by Scott Hahn, alongside <em>The Divine Primacy of the Bishop of Rome</em> and <em>The Pope, the Council, and the Mass</em>.</span><span class="lib-go">Browse the books &rarr;</span></span>
+  </a>
+  <div class="lib-arch reveal">
+   <p class="lib-arch-k">From the Archives</p>
+   <ul class="lib-index">
+    <li><a href="essays"><strong>Essay Archive</strong><span>Scholarly essays and commentary on ecumenism, Vatican II, Catholic tradition, and theological renewal.</span></a></li>
+    <li><a href="videos"><strong>Video Archive</strong><span>The collected lectures, debates, and interviews of Dr. James Likoudis.</span></a></li>
+    <li><a href="photos"><strong>Photo Archive</strong><span>Historical photographs from the life and apostolate of James Likoudis.</span></a></li>
+    <li><a href="resources"><strong>Research Resources</strong><span>Reader&rsquo;s guides, archives, and study resources.</span></a></li>
+   </ul>
+  </div>
+ </div>
+</section>
 <style>
 .lib-home{background:#fff;padding:6rem 2rem;border-bottom:1px solid rgba(200,169,110,.25)}
 .lib-inner{max-width:1100px;margin:0 auto}
@@ -1304,7 +1412,7 @@
       <div class="lead-card"><img src="images/abp-cordileone.jpg" alt="" loading="lazy"><p class="lead-n">Archbishop J. Salvatore Cordileone</p><p class="lead-r">Episcopal Advisor</p></div>
       <div class="lead-card"><img src="images/bishop-rhoades.jpg" alt="" loading="lazy"><p class="lead-n">Bishop Kevin C. Rhoades</p><p class="lead-r">Episcopal Advisor</p></div>
     </div>
-    <p style="text-align:center;margin-top:2rem"><a href="team" class="book-link">Meet the full board, fellows, advisory council, and staff &rarr;</a></p>
+    <p class="lead-more"><a href="team" class="btn-outline lead-btn">Meet the Full Team</a></p>
   </div>
 </section>
 <style>
@@ -1436,14 +1544,14 @@
 </section>
 <section class="lb-sec on-light" id="press" aria-label="Library holdings and press">
   <div class="lb-row">
-    <div class="lb-head"><span class="section-label">In Libraries Worldwide</span><p>James Likoudis's books are held by research and seminary libraries including these. <a href="https://search.worldcat.org/search?q=james+likoudis&amp;offset=1" target="_blank" rel="noopener">Find a library near you</a></p></div>
+    <div class="lb-head"><span class="section-label">In Libraries Worldwide</span><p>James Likoudis's books are held by research and seminary libraries including these. <a class="lb-find" href="https://search.worldcat.org/search?q=james+likoudis&amp;offset=1" target="_blank" rel="noopener">Find a library near&nbsp;you&nbsp;&rarr;</a></p></div>
     <div class="lb-band lb-lib"><ul class="lb-track"><li><img src="images/libraries/oxford.png" alt="Oxford"><span>Oxford</span></li><li><img src="images/libraries/harvard.png" alt="Harvard"><span>Harvard</span></li><li><img src="images/libraries/princeton.png" alt="Princeton"><span>Princeton</span></li><li><img src="images/libraries/johns-hopkins.png" alt="Johns Hopkins"><span>Johns Hopkins</span></li><li><img src="images/libraries/columbia.png" alt="Columbia"><span>Columbia</span></li><li><img src="images/libraries/notre-dame.png" alt="Notre Dame"><span>Notre Dame</span></li><li><img src="images/libraries/chicago.png" alt="Univ. of Chicago"><span>Univ. of Chicago</span></li><li><img src="images/libraries/british-library.png" alt="British Library"><span>British Library</span></li><li><img src="images/libraries/cua.png" alt="CUA"><span>CUA</span></li><li><img src="images/libraries/georgetown.png" alt="Georgetown"><span>Georgetown</span></li><li><img src="images/libraries/library-of-congress.png" alt="Library of Congress"><span>Library of Congress</span></li><li><img src="images/libraries/franciscan-university.png" alt="Franciscan University"><span>Franciscan University</span></li><li><img src="images/libraries/pontifical-st-thomas-aquinas.png" alt="Pontifical U. of St. Thomas Aquinas"><span>Pontifical U. of St. Thomas Aquinas</span></li><li><img src="images/libraries/sacred-heart-major-seminary.png" alt="Sacred Heart Major Seminary"><span>Sacred Heart Major Seminary</span></li><li><img src="images/libraries/st-patricks-seminary.png" alt="St. Patrick's Seminary"><span>St. Patrick's Seminary</span></li><li><img src="images/libraries/christendom-college.png" alt="Christendom College"><span>Christendom College</span></li><li><img src="images/libraries/st-marys-seminary.png" alt="St. Mary's Seminary &amp; University"><span>St. Mary's Seminary &amp; U.</span></li><li><img src="images/libraries/pontifical-north-american-college.png" alt="Pontifical North American College"><span>Pontifical N. American College</span></li><li aria-hidden="true"><img src="images/libraries/oxford.png" alt=""><span>Oxford</span></li><li aria-hidden="true"><img src="images/libraries/harvard.png" alt=""><span>Harvard</span></li><li aria-hidden="true"><img src="images/libraries/princeton.png" alt=""><span>Princeton</span></li><li aria-hidden="true"><img src="images/libraries/johns-hopkins.png" alt=""><span>Johns Hopkins</span></li><li aria-hidden="true"><img src="images/libraries/columbia.png" alt=""><span>Columbia</span></li><li aria-hidden="true"><img src="images/libraries/notre-dame.png" alt=""><span>Notre Dame</span></li><li aria-hidden="true"><img src="images/libraries/chicago.png" alt=""><span>Univ. of Chicago</span></li><li aria-hidden="true"><img src="images/libraries/british-library.png" alt=""><span>British Library</span></li><li aria-hidden="true"><img src="images/libraries/cua.png" alt=""><span>CUA</span></li><li aria-hidden="true"><img src="images/libraries/georgetown.png" alt=""><span>Georgetown</span></li><li aria-hidden="true"><img src="images/libraries/library-of-congress.png" alt=""><span>Library of Congress</span></li><li aria-hidden="true"><img src="images/libraries/franciscan-university.png" alt=""><span>Franciscan University</span></li><li aria-hidden="true"><img src="images/libraries/pontifical-st-thomas-aquinas.png" alt=""><span>Pontifical U. of St. Thomas Aquinas</span></li><li aria-hidden="true"><img src="images/libraries/sacred-heart-major-seminary.png" alt=""><span>Sacred Heart Major Seminary</span></li><li aria-hidden="true"><img src="images/libraries/st-patricks-seminary.png" alt=""><span>St. Patrick's Seminary</span></li><li aria-hidden="true"><img src="images/libraries/christendom-college.png" alt=""><span>Christendom College</span></li><li aria-hidden="true"><img src="images/libraries/st-marys-seminary.png" alt=""><span>St. Mary's Seminary &amp; U.</span></li><li aria-hidden="true"><img src="images/libraries/pontifical-north-american-college.png" alt=""><span>Pontifical N. American College</span></li></ul></div>
   </div>
   <div class="lb-row">
     <div class="lb-head"><span class="section-label">In the Press</span></div>
     <div class="lb-band lb-press rev"><ul class="lb-track"><li><img src="https://likoudislegacy.com/images/lik-nyt.png" alt="New York Times"><span>New York Times</span></li><li><img src="https://likoudislegacy.com/images/lik-ncr.png" alt="National Catholic Register"><span>Nat'l Catholic Register</span></li><li><img src="lik-wpi.png" alt="Where Peter Is"><span>Where Peter Is</span></li><li><img src="https://likoudislegacy.com/images/lik-catholic-answers.png" alt="Catholic Answers"><span>Catholic Answers</span></li><li><img src="images/lik-ewtn-logo.png" alt="EWTN"><span>EWTN</span></li><li><img src="https://likoudislegacy.com/images/lik-catholic-culture.png" alt="Catholic Culture"><span>Catholic Culture</span></li><li><img src="https://likoudislegacy.com/images/lik-patheos.png" alt="Patheos"><span>Patheos</span></li><li><img src="images/lik-ce-square.jpg" alt="Catholic Exchange"><span>Catholic Exchange</span></li><li><img src="https://likoudislegacy.com/images/lik-aleteia.png" alt="Aleteia"><span>Aleteia</span></li><li><img src="https://likoudislegacy.com/images/lik-crisis.jpg" alt="Crisis Magazine"><span>Crisis Magazine</span></li><li><img src="images/lik-hpr-logo.png" alt="Homiletic & Pastoral Review"><span>Hom. &amp; Pastoral Review</span></li><li><img src="https://likoudislegacy.com/images/lik-new-oxford-review.png" alt="New Oxford Review"><span>New Oxford Review</span></li><li><img src="https://likoudislegacy.com/images/lik-catholic-world-news.png" alt="Catholic World News"><span>Catholic World News</span></li><li><img src="images/human-life-review.png" alt="Human Life Review"><span>Human Life Review</span></li><li><img src="https://likoudislegacy.com/images/lik-wanderer.jpg" alt="The Wanderer"><span>The Wanderer</span></li><li><img src="images/pints-with-aquinas.png" alt="Pints with Aquinas"><span>Pints with Aquinas</span></li><li><img src="images/lik-cwr-logo.png" alt="Catholic World Report"><span>Catholic World Report</span></li><li><img src="images/tradition-and-sanity.png" alt="Tradition and Sanity"><span>Tradition &amp; Sanity</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-nyt.png" alt=""><span>New York Times</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-ncr.png" alt=""><span>Nat'l Catholic Register</span></li><li aria-hidden="true"><img src="lik-wpi.png" alt=""><span>Where Peter Is</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-catholic-answers.png" alt=""><span>Catholic Answers</span></li><li aria-hidden="true"><img src="images/lik-ewtn-logo.png" alt=""><span>EWTN</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-catholic-culture.png" alt=""><span>Catholic Culture</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-patheos.png" alt=""><span>Patheos</span></li><li aria-hidden="true"><img src="images/lik-ce-square.jpg" alt=""><span>Catholic Exchange</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-aleteia.png" alt=""><span>Aleteia</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-crisis.jpg" alt=""><span>Crisis Magazine</span></li><li aria-hidden="true"><img src="images/lik-hpr-logo.png" alt=""><span>Hom. &amp; Pastoral Review</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-new-oxford-review.png" alt=""><span>New Oxford Review</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-catholic-world-news.png" alt=""><span>Catholic World News</span></li><li aria-hidden="true"><img src="images/human-life-review.png" alt=""><span>Human Life Review</span></li><li aria-hidden="true"><img src="https://likoudislegacy.com/images/lik-wanderer.jpg" alt=""><span>The Wanderer</span></li><li aria-hidden="true"><img src="images/pints-with-aquinas.png" alt=""><span>Pints with Aquinas</span></li><li aria-hidden="true"><img src="images/lik-cwr-logo.png" alt=""><span>Catholic World Report</span></li><li aria-hidden="true"><img src="images/tradition-and-sanity.png" alt=""><span>Tradition &amp; Sanity</span></li></ul></div>
   </div>
-<p class="lb-ctl"><button type="button" id="lbToggle" aria-pressed="false">Pause the logos</button></p> <script>(function(){var b=document.getElementById("lbToggle");if(!b)return;var s=b.closest(".lb-sec");b.addEventListener("click",function(){var on=s.classList.toggle("is-paused");b.setAttribute("aria-pressed",on?"true":"false");b.textContent=on?"Resume the logos":"Pause the logos"})})();</script> </section>
+  </section>
 <section class="patrons on-dark">
   <div class="patrons-inner reveal">
     <h2 class="section-title" style="color:var(--cream);">Partners</h2>
@@ -1468,17 +1576,22 @@
         <img src="https://olfoundation.net/wp-content/uploads/2015/11/cropped-OLF-Logo.png" alt="Orientale Lumen Foundation">
         <span class="patron-name">Orientale Lumen Foundation</span>
       </a>
+      <a href="contact" class="patron-card patron-join">
+        <span class="patron-plus" aria-hidden="true">+</span>
+        <span class="patron-name">Partner with the Foundation</span>
+      </a>
     </div>
   </div>
 </section>
 
-<div class="section-ornament on-navy"><span>✦</span></div>
 <!-- GIVE CTA -->
 
-<section class="give-cta on-light">
-  <div class="give-cta-inner reveal">
-    <div class="give-methods-section">
-      <div class="give-methods">
+<section class="give-cta on-light" aria-labelledby="give-h">
+  <div class="give-wrap reveal">
+    <span class="section-label">Support the Foundation</span>
+    <h2 id="give-h" class="section-title">Honor the Legacy. Advance the Work.</h2>
+    <p class="give-lede">Gifts support <em>The Kydones Review</em>, the Fellows Program and microgrants, new editions of James Likoudis&rsquo;s work, and, in time, an endowed academic chair.</p>
+    <div class="give-methods">
         <a href="https://donate.stripe.com/8x200beyMgHugS84Xla3u00" class="give-method" target="_blank">
           <div class="give-method-circle"><img src="https://likoudislegacy.com/images/pay-stripe.svg" alt="Stripe"></div>
           <span class="give-method-name">Credit Card</span>
@@ -1492,12 +1605,8 @@
           <span class="give-method-name">Patreon</span>
         </a>
       </div>
-    </div>
-    <div class="give-cta-text">
-      <span class="section-label">Support the Foundation</span>
-      <h2 class="section-title" style="color:var(--navy);">Honor the Legacy.<br>Advance the Work.</h2>
-      <a href="donate" class="btn-primary" style="margin-top:1.75rem;display:inline-block;">Make a Gift Today</a>
-    </div>
+    <a href="donate" class="btn-primary give-main">Make a Gift Today</a>
+    <p class="give-fine">The Likoudis Legacy Foundation is a 501(c)(3) nonprofit, <span class="nowrap">EIN 99-3126276</span>. Gifts are tax-deductible to the extent permitted by law. To give stock or make a planned gift, write to <a href="mailto:alikoudis@likoudislegacy.com">alikoudis@likoudislegacy.com</a>.</p>
   </div>
 </section>
 
@@ -1713,6 +1822,24 @@
 
 
 
+<div class="gift-note" id="giftNote" role="status" aria-live="polite" hidden><span class="gn-mark" aria-hidden="true">&#10022;</span><span class="gn-text"><strong id="gnName"></strong><span id="gnTier"></span></span><a class="gn-give" href="donate">Give</a><button type="button" class="gn-x" aria-label="Hide these notes">&times;</button></div>
+<script>
+(function(){
+  var people=[["Alice","the Founders Circle"],["Liz","the Founders Circle"],["Ben","the Patrons"],["Pauline","the Benefactors"],["Joseph","the Benefactors"],["Will","the Benefactors"],["Todd","the Benefactors"],["Colin","the Supporters"],["Jon","the Supporters"],["Robert","the Supporters"]];
+  var el=document.getElementById('giftNote'); if(!el) return;
+  try{ if(sessionStorage.getItem('llfGiftNotes')==='off') return; }catch(e){}
+  for(var i=people.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=people[i];people[i]=people[j];people[j]=t;}
+  var n=0, shown=0, started=false, timer=null;
+  function show(){ if(document.querySelector('.llf-promo-overlay')){timer=setTimeout(show,8000);return;}
+    var p=people[n++%people.length]; document.getElementById('gnName').textContent=p[0]+' gave to the Foundation'; document.getElementById('gnTier').textContent='One of '+p[1];
+    el.hidden=false; requestAnimationFrame(function(){el.classList.add('on');});
+    setTimeout(function(){el.classList.remove('on'); setTimeout(function(){el.hidden=true;},400);},7000);
+    if(++shown<5) timer=setTimeout(show,26000); }
+  function begin(){ if(started) return; if(window.scrollY<window.innerHeight*0.8) return; started=true; timer=setTimeout(show,2500); }
+  window.addEventListener('scroll',begin,{passive:true});
+  el.querySelector('.gn-x').addEventListener('click',function(){ clearTimeout(timer); el.classList.remove('on'); el.hidden=true; try{sessionStorage.setItem('llfGiftNotes','off');}catch(e){} });
+})();
+</script>
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
@@ -1724,7 +1851,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; Tax ID: 99-3126276 &middot; Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 
 <script>
