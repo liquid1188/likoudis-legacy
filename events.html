@@ -299,6 +299,23 @@
   .event-date-badge { display: none; }
   .event-card-body { padding: 2rem 1.5rem; }
 }
+
+/* Readability: larger, darker small text */
+.event-status{font-size:.74rem!important;letter-spacing:.14em!important}
+.event-subtitle{font-size:.92rem!important;letter-spacing:.1em!important}
+.event-date-month,.event-date-year{font-size:.72rem!important}
+.event-meta-text{font-size:1rem!important;color:#3a4352!important}
+.event-meta-label{font-size:.76rem!important;color:#8a6d3b!important;letter-spacing:.13em!important}
+.event-description{font-size:1.22rem!important;color:#3a4352!important}
+.event-speakers-label,.event-program-label{font-size:.74rem!important;opacity:1!important}
+.speaker-role{font-size:.86rem!important;color:#4a5363!important}
+.event-partner-label{font-size:.7rem!important;color:rgba(200,169,110,.85)!important}
+.event-partner-desc{font-size:.82rem!important}
+.event-meta-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:center 22%;border:1px solid rgba(200,169,110,.5);flex-shrink:0;margin-top:2px}
+.rc-row{display:grid;grid-template-columns:150px 1fr;gap:2rem;align-items:start;margin-bottom:2.5rem}
+.rc-row .event-description{margin-bottom:0}
+.rc-cover img{display:block;width:100%;height:auto;box-shadow:0 14px 28px -14px rgba(13,27,42,.6);border:1px solid rgba(200,169,110,.25)}
+@media(max-width:640px){.rc-row{display:block}.rc-row::after{content:"";display:block;clear:both}.rc-cover{float:left;width:92px;margin:.35rem 1.1rem .5rem 0}.rc-row .event-description{font-size:1.08rem!important}}
 </style>
 </head>
 <body><a class="skip-link" href="#main">Skip to main content</a>
@@ -341,7 +358,7 @@
           <p class="event-subtitle">A guided reading program on papal primacy &amp; Catholic–Orthodox ecumenism</p>
         </div>
         <div class="event-date-badge" style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:0.35rem;padding:1rem 1.25rem;">
-          <span style="font-size:0.58rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);display:block;">Next Meeting</span>
+          <span style="font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);display:block;">Next Meeting</span>
           <span style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--cream);line-height:1.2;display:block;text-align:center;">TBA</span>
         </div>
       </div>
@@ -354,8 +371,8 @@
               <em>The Divine Primacy of the Bishop of Rome and Modern Eastern Orthodoxy</em> — James Likoudis
             </div>
           </div>
-          <div class="event-meta-item">
-            <span class="event-meta-icon">👤</span>
+          <div class="event-meta-item" style="align-items:center">
+            <img class="event-meta-avatar" src="images/liz-moncada.jpg" alt="Liz Moncada Sandoval" loading="lazy" width="44" height="44">
             <div class="event-meta-text">
               <span class="event-meta-label">Led by</span>
               Liz Moncada Sandoval
@@ -369,8 +386,11 @@
             </div>
           </div>
         </div>
+        <div class="rc-row">
+        <a class="rc-cover" href="books/divine-primacy"><img src="images/book-divine-primacy.jpg?v=2" alt="The Divine Primacy of the Bishop of Rome and Modern Eastern Orthodoxy, by James Likoudis" loading="lazy" width="1000" height="1545"></a>
         <div class="event-description">
           <p>The Foundation's Book Club brings together experienced and amateur scholars to read and discuss the works of James Likoudis, beginning with one of his most important contributions to ecumenical dialogue, <em>The Divine Primacy of the Bishop of Rome and Modern Eastern Orthodoxy</em>. Alongside the reading, the Foundation is developing a companion seminar series featuring leading scholars on papal primacy and Catholic–Orthodox relations.</p>
+        </div>
         </div>
         <div class="event-cta">
           <a href="bookclub" class="btn-primary">Learn More</a>
@@ -392,8 +412,8 @@
           <h2 class="event-title">Orientale Lumen XXX Conference</h2>
           <p class="event-subtitle">&ldquo;Ecumenism at a Crossroad: Consensus Achieved &mdash; What&rsquo;s Next?&rdquo;</p>
           <div style="margin-top:1.25rem;">
-            <span style="display:block;font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--cream);margin-bottom:0.65rem;">Co-sponsored by</span>
-            <div style="display:flex;align-items:stretch;gap:1.1rem;flex-wrap:wrap;margin-bottom:1.75rem;"><a href="https://olfoundation.net" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-olf.png" alt="Orientale Lumen Foundation" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.55rem;line-height:1.15;color:var(--navy);text-align:center;">Orientale Lumen Foundation</span></a><a href="https://likoudislegacy.com" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/logo.png" alt="Likoudis Legacy Foundation" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.55rem;line-height:1.15;color:var(--navy);text-align:center;">Likoudis Legacy Foundation</span></a><a href="https://washtheocon.org" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-wtc.png" alt="Washington Theological Consortium" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.55rem;line-height:1.15;color:var(--navy);text-align:center;">Washington Theological Consortium</span></a><a href="https://huffingtoninstitute.hchc.edu" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-hchc.png" alt="Huffington Ecumenical Institute" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.55rem;line-height:1.15;color:var(--navy);text-align:center;">Huffington Ecumenical Institute &middot; HCHC</span></a></div>
+            <span style="display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--cream);margin-bottom:0.65rem;">Co-sponsored by</span>
+            <div style="display:flex;align-items:stretch;gap:1.1rem;flex-wrap:wrap;margin-bottom:1.75rem;"><a href="https://olfoundation.net" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-olf.png" alt="Orientale Lumen Foundation" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.66rem;line-height:1.2;color:var(--navy);text-align:center;">Orientale Lumen Foundation</span></a><a href="https://likoudislegacy.com" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/logo.png" alt="Likoudis Legacy Foundation" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.66rem;line-height:1.2;color:var(--navy);text-align:center;">Likoudis Legacy Foundation</span></a><a href="https://washtheocon.org" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-wtc.png" alt="Washington Theological Consortium" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.66rem;line-height:1.2;color:var(--navy);text-align:center;">Washington Theological Consortium</span></a><a href="https://huffingtoninstitute.hchc.edu" target="_blank" rel="noopener" style="background:#fff;border-radius:10px;padding:0.7rem 0.65rem;display:flex;flex-direction:column;align-items:center;gap:0.4rem;width:112px;text-decoration:none;"><img src="https://likoudislegacy.com/images/sponsor-hchc.png" alt="Huffington Ecumenical Institute" style="height:40px;width:auto;max-width:92px;object-fit:contain;"><span style="font-size:0.66rem;line-height:1.2;color:var(--navy);text-align:center;">Huffington Ecumenical Institute &middot; HCHC</span></a></div>
 <a href="/orientale-lumen" style="display:block;">
   <img src="newsletter/ol-xxx-2026/group-photo.jpg" alt="Participants of Orientale Lumen XXX at the Saint John Paul II Shrine and Retreat House" style="width:100%;display:block;" loading="lazy">
 </a>
@@ -417,7 +437,7 @@
             <div class="event-meta-text">
               <span class="event-meta-label">Venue</span>
               Saint John Paul II National Shrine &amp; Retreat Center<br>
-              <span style="color:var(--muted);font-size:0.72rem;">Washington, D.C.</span>
+              <span style="color:#4a5363;font-size:0.88rem;">Washington, D.C.</span>
             </div>
           </div>
           <div class="event-meta-item">
