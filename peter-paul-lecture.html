@@ -63,6 +63,13 @@
   .pp-tier p { font-size: .92rem; margin: 0; }
   .pp-center { text-align: center; }
   @media (max-width: 760px) { .pp-topics, .pp-fund { grid-template-columns: 1fr; } .pp-sec { padding: 4.5rem 1.4rem; } }
+  .pp-fund-bg{position:relative;background:#0e1b2e url('images/baldacchino.webp') 25% 35%/170% auto no-repeat}
+  .pp-fund-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,27,46,.9) 0%,rgba(14,27,46,.72) 55%,rgba(14,27,46,.45) 100%)}
+  .pp-fund-bg>.pp-narrow{position:relative}
+  .pp-fund-bg .section-title{color:var(--cream)!important}
+  .pp-fund-bg>.pp-narrow>p{color:rgba(244,237,224,.9)!important}
+  @media(max-width:760px){.pp-fund-bg{background-size:cover!important;background-position:62% 40%!important}}
+  .pp-fund-bg .pp-credit2{text-align:center;font-size:.75rem;color:rgba(244,237,224,.55);margin-top:2.5rem!important}
 </style>
 </head>
 <body><a class="skip-link" href="#main">Skip to main content</a>
@@ -122,10 +129,10 @@
   </div>
 </section>
 
-<section class="pp-sec cream" id="fund">
+<section class="pp-sec pp-fund-bg" id="fund">
   <div class="pp-narrow reveal">
     <span class="section-label">Support the Lecture</span>
-    <h2 class="section-title" style="color:var(--navy);">Fund the First Lecture</h2>
+    <h2 class="section-title">Fund the First Lecture</h2>
     <div class="divider"></div>
     <p>The lecture is a simple thing to make possible. One scholar travels to Baltimore and speaks for one evening, and the recording stays free in the Foundation&rsquo;s video archive for anyone to watch.</p>
     <div class="pp-fund">
@@ -134,6 +141,7 @@
       <div class="pp-tier"><div class="amt">$250</div><h3>Share the Lecture</h3><p>Covers filming and livestreaming so the lecture reaches people far from Baltimore.</p></div>
     </div>
     <p class="pp-center"><a href="donate" class="btn-primary">Give to the Lecture</a></p>
+    <p class="pp-credit2">Background: Bernini&rsquo;s baldacchino over the tomb of Saint Peter, St. Peter&rsquo;s Basilica.</p>
   </div>
 </section>
 
