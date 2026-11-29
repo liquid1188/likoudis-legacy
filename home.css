@@ -1513,3 +1513,8 @@
 .james-home .jl-links{justify-content:flex-start}
 .jl-video{border-top:0;padding-top:0}
 @media(max-width:768px){.james-home .jl-print{text-align:center}.james-home .jl-links{justify-content:center}}
+
+/* Leadership: all six directors */
+.lead-dir{grid-template-columns:repeat(6,minmax(0,170px))}
+@media(max-width:1100px){.lead-dir{grid-template-columns:repeat(3,minmax(0,200px))}}
+@media(max-width:760px){.lead-dir{grid-template-columns:repeat(2,minmax(0,1fr))}}
