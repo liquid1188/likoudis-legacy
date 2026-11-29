@@ -1621,3 +1621,7 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .why-photo{margin:0 0 2rem}
 .why-photo img{display:block;width:100%;height:auto;border:1px solid rgba(200,169,110,.35)}
 .why-photo figcaption{font-size:.82rem;line-height:1.5;color:#4a5363;margin-top:.55rem}
+@media(min-width:901px){.purpose-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
+.why-photo{margin:0 0 1.6rem!important}
+.why-about{margin-top:2rem;padding-top:1.75rem;border-top:1px solid rgba(200,169,110,.45);color:var(--muted);line-height:1.85}
+.why-more{margin-top:1.5rem}
