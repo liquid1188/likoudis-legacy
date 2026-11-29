@@ -1629,3 +1629,4 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .kyd-give a{color:#8a6d3b;text-decoration:none;border-bottom:1px solid rgba(138,109,59,.4);padding-bottom:2px}
 .kyd-give a:hover{color:var(--navy);border-color:var(--navy)}
 @media(max-width:900px){.kyd-give{grid-column:1/-1;text-align:center}}
+.why-about-top{margin:0 0 2rem!important;padding:0 0 1.75rem!important;border-top:0!important;border-bottom:1px solid rgba(200,169,110,.45)}
