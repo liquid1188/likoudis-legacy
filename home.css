@@ -1526,3 +1526,9 @@
 .endorsement-card.featured-full{padding-top:30px!important;padding-bottom:30px!important}
 .endorsements .endorse-quote{margin-bottom:18px!important}
 @media(max-width:768px){.endorsements{padding-top:28px!important;padding-bottom:28px!important}.endorsement-card.featured-full{padding:24px 20px!important}}
+
+/* Archbishop Lori's photo larger, card height unchanged (space taken from the padding below it) */
+.endorsements .endorse-person{padding-top:14px}
+.endorsements .endorse-person img{width:80px!important;height:80px!important}
+.endorsement-card.featured-full{padding-bottom:16px!important}
+@media(max-width:768px){.endorsements .endorse-person img{width:76px!important;height:76px!important}.endorsement-card.featured-full{padding-bottom:12px!important}}
