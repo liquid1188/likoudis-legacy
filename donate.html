@@ -31,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css?v=20261129c">
+<link rel="stylesheet" href="style.css?v=20261129d">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   img, video, iframe { max-width: 100% !important; }
@@ -463,6 +463,6 @@ c.querySelector('.campaign-fill').style.setProperty('--pct',p.toFixed(1)+'%');
 var st=c.querySelectorAll('.campaign-steps li');[.25,.5,.75].forEach(function(k,i){if(st[i])st[i].textContent=f(d.goal*k);});
 c.querySelector('.campaign-left').textContent=d.raised>=d.goal?'Goal reached. Thank you!':f(d.goal-d.raised)+' to go. '+Math.round(p)+'% of the goal is in hand.';}).catch(function(){});})();
 </script>
-<script src="main.js?v=20261127"></script>
+<script src="main.js?v=20261129"></script>
 </body>
 </html>

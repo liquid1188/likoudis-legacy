@@ -44,12 +44,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const btt = document.createElement('button');
   btt.className = 'back-to-top';
   btt.setAttribute('aria-label', 'Back to top');
-  btt.innerHTML = '↑';
-  document.body.appendChild(btt);
-
-  window.addEventListener('scroll', () => {
-    btt.classList.toggle('visible', window.scrollY > 500);
-  }, { passive: true });
+  btt.innerHTML = 'Back to top &uarr;';
+  btt.type = 'button';
+  const fbot = document.querySelector('footer .footer-bottom') || document.querySelector('footer');
+  if (fbot) fbot.appendChild(btt);
 
   btt.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

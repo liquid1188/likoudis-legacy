@@ -359,7 +359,7 @@ footer {
   /* Footer */
   .footer-inner { grid-template-columns: 1fr 1fr !important; gap: 2rem !important; }
   .home-preview-img { max-width: 100%; }
-  .back-to-top { bottom: 1rem; right: 1rem; }
+
 }
 
 /* ── SMALL MOBILE (≤ 480px) ── */
@@ -625,3 +625,9 @@ p,li,dd{text-wrap:pretty}
 a[href^="tel"],a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important}
 .ein{color:inherit}
 footer .ein,.on-dark .ein,[class*="navy"] .ein{color:var(--gold)}
+
+/* back to top lives in the footer, Nov 29 2026 */
+.back-to-top{display:block;margin:1.1rem auto 0;background:none;border:0;padding:.4rem .6rem;font:inherit;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,237,224,.6);cursor:pointer}
+.back-to-top:hover,.back-to-top:focus-visible{color:var(--gold)}
+html,body{margin:0}
+footer{margin-bottom:0}
