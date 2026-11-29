@@ -644,3 +644,4 @@ footer{margin-bottom:0}
 .lib-fan img,.pc-books img{backface-visibility:hidden;-webkit-backface-visibility:hidden;outline:1px solid transparent;image-rendering:auto;transform-style:preserve-3d}
 .lib-fan .f-l{transform:rotate(-7deg) translateZ(0)}
 .lib-fan .f-r{transform:rotate(7deg) translateZ(0)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
