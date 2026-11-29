@@ -1546,3 +1546,9 @@
 /* Homepage navigation: solid navy, brighter labels, hairline antique gold divider */
 nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid rgba(200,169,110,.14)}
 .nav-links a{color:rgba(244,237,224,.9)}
+
+/* Library fans: spread the side covers so more of each shows */
+.lib-fan{max-width:420px!important}
+.lib-fan .f-l{transform:translateX(-14px) rotate(-10deg)!important}
+.lib-fan .f-r{transform:translateX(14px) rotate(10deg)!important}
+@media(max-width:768px){.lib-fan{max-width:360px!important}.lib-fan .f-l{transform:translateX(-6px) rotate(-10deg)!important}.lib-fan .f-r{transform:translateX(6px) rotate(10deg)!important}}
