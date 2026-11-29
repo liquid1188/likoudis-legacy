@@ -1484,10 +1484,9 @@
 .hero{position:relative;isolation:isolate;overflow:hidden}
 .hero-window,.hero-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .hero-window{background:url(images/holy-spirit-window.jpg?v=1) no-repeat;background-size:820px auto;background-position:50% calc(140px - 619px);
- -webkit-mask-image:radial-gradient(ellipse 360px 300px at 50% 130px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%);mask-image:radial-gradient(ellipse 360px 300px at 50% 130px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%)}
-.hero-shade{background:linear-gradient(to bottom,rgba(14,27,46,0) 0,rgba(14,27,46,0) 175px,rgba(14,27,46,.85) 225px,rgba(14,27,46,.97) 255px,rgba(14,27,46,.97) 100%)}
-@media(min-width:769px){.hero{padding-top:calc(72px + 11.75rem)!important}}
-@media(max-width:768px){.hero{padding-top:calc(72px + env(safe-area-inset-top,0px) + 8.75rem)!important}
-.hero-window{background-size:480px auto;background-position:50% calc(126px - 363px);-webkit-mask-image:radial-gradient(ellipse 210px 170px at 50% 120px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%);mask-image:radial-gradient(ellipse 210px 170px at 50% 120px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%)}
-.hero-shade{background:linear-gradient(to bottom,rgba(14,27,46,0) 0,rgba(14,27,46,0) 155px,rgba(14,27,46,.85) 190px,rgba(14,27,46,.97) 212px,rgba(14,27,46,.97) 100%)}}
-@media(prefers-reduced-transparency:reduce){.hero-window{opacity:.6}}
+ -webkit-mask-image:radial-gradient(ellipse 360px 400px at 50% 140px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%);mask-image:radial-gradient(ellipse 360px 400px at 50% 140px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%)}
+.hero-shade{background:linear-gradient(to bottom,rgba(14,27,46,0) 0,rgba(14,27,46,.1) 200px,rgba(14,27,46,.75) 330px,rgba(14,27,46,.9) 100%)}
+@media(min-width:769px){.hero{padding-top:calc(72px + 9.75rem)!important}}
+@media(max-width:768px){.hero{padding-top:calc(72px + env(safe-area-inset-top,0px) + 6.75rem)!important}
+.hero-window{background-size:480px auto;background-position:50% calc(116px - 363px);-webkit-mask-image:radial-gradient(ellipse 210px 240px at 50% 116px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%);mask-image:radial-gradient(ellipse 210px 240px at 50% 116px,#000 0%,rgba(0,0,0,.8) 40%,transparent 100%)}
+.hero-shade{background:linear-gradient(to bottom,rgba(14,27,46,0) 0,rgba(14,27,46,.1) 160px,rgba(14,27,46,.78) 250px,rgba(14,27,46,.9) 100%)}}
