@@ -1255,6 +1255,15 @@
 .lb-head a.lb-find{color:#8a6d3b!important;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(200,169,110,.6);margin-top:0!important}
 </style>
 <style>.pc-img.pc-banner{aspect-ratio:auto!important;background:var(--ivory,#faf7f2);padding:1.1rem 1rem;border-bottom:1px solid rgba(200,169,110,.35)}.pc-img.pc-banner img{height:auto!important;object-fit:contain!important;opacity:1!important;box-shadow:0 10px 24px -12px rgba(13,27,42,.55)}</style>
+<style>
+/* Library: two book cards, Nov 29 2026 */
+.lib-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.lib-pair .lib-books{grid-template-columns:1fr!important;gap:1.5rem!important;text-align:center;align-content:start;padding:1.6rem 1.5rem 2.1rem!important}
+.lib-pair .lib-fan{height:clamp(230px,24vw,300px)!important;max-width:340px;width:100%;margin:0 auto}
+.lib-pair .lib-books strong{font-size:clamp(1.6rem,2.4vw,2.1rem)!important}
+.lib-pair .lib-books .lib-d{font-size:.98rem!important}
+@media(max-width:900px){.lib-pair{grid-template-columns:1fr;gap:1.25rem}.lib-pair .lib-fan{height:230px!important}}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NAV -->
@@ -1334,10 +1343,16 @@
 <section class="lib-home on-light" aria-labelledby="lib-h">
  <div class="lib-inner">
   <div class="lib-head reveal"><span class="section-label">Books and Archives</span><h2 id="lib-h" class="section-title">The Library</h2><p>Books, essays, recordings, and photographs from the work of James Likoudis and the Foundation.</p></div>
+  <div class="lib-pair">
   <a class="lib-books reveal" href="books">
    <span class="lib-fan" aria-hidden="true"><img class="f-l" src="images/book-divine-primacy.jpg" alt="" width="517" height="800" loading="lazy"><img class="f-r" src="images/61OLMva27vL._SL1024_.jpg" alt="" width="560" height="800" loading="lazy"><img class="f-c" src="images/book-ending-schism.jpg" alt="" width="878" height="1329" loading="lazy"></span>
-   <span class="lib-ft"><span class="lib-k">Books &amp; Editions</span><strong>His writing on Rome and the East</strong><span class="lib-d">A new edition of <em>Ending the Byzantine Greek Schism</em>, with a foreword by Scott Hahn, joins <em>The Divine Primacy of the Bishop of Rome</em> and <em>Eastern Orthodoxy and the See of Peter</em>.</span><span class="lib-go">Browse the books &rarr;</span></span>
+   <span class="lib-ft"><span class="lib-k">East and West</span><strong>His trilogy on Rome and the East</strong><span class="lib-d">His three books on the Catholic and Orthodox Churches. <em>Ending the Byzantine Greek Schism</em> returned in 2026 with a foreword by Scott Hahn.</span><span class="lib-go">See the books on East and West &rarr;</span></span>
   </a>
+  <a class="lib-books reveal reveal-delay-1" href="books#catalog">
+   <span class="lib-fan" aria-hidden="true"><img class="f-l" src="images/book-faith-in-crisis.jpg" alt="" width="576" height="800" loading="lazy"><img class="f-r" src="images/book-congar-challenge.jpg" alt="" width="792" height="1200" loading="lazy"><img class="f-c" src="images/thepopethecouncilthemass.jpg" alt="" width="384" height="600" loading="lazy"></span>
+   <span class="lib-ft"><span class="lib-k">Vatican II and the Liturgy</span><strong>The Council, the Mass, and traditionalism</strong><span class="lib-d">Books by James Likoudis and the Foundation, from <em>The Pope, the Council, and the Mass</em> to a new edition of Congar&rsquo;s <em>Challenge to the Church</em>.</span><span class="lib-go">See the books on Vatican II &rarr;</span></span>
+  </a>
+</div>
   <div class="lib-arch reveal">
    <p class="lib-arch-k">From the Archives</p>
    <ul class="lib-index">
