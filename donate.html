@@ -169,7 +169,8 @@
   <div class="header-divider"></div>
 </div>
 
-<div style="background:var(--gold,#c8a96e);text-align:center;padding:.9rem 1rem;font-size:.9rem;"><a href="givingtuesday" style="color:var(--navy,#0e1b2e);text-decoration:none;font-weight:600;">GivingTuesday is December 1. See what this year&rsquo;s gifts will build &rarr;</a></div>
+<div id="gtBanner" style="background:var(--gold,#c8a96e);text-align:center;padding:.9rem 1rem;font-size:.9rem;"><a href="givingtuesday" style="color:var(--navy,#0e1b2e);text-decoration:none;font-weight:600;">GivingTuesday is December 1. See what this year&rsquo;s gifts will build &rarr;</a></div>
+<script>(function(){if(Date.now()>=Date.parse('2026-12-03T05:00:00Z')){var b=document.getElementById('gtBanner');if(b)b.remove();}})();</script>
 <!-- CAPITAL CAMPAIGN: the figures below are the fallback; the bar refreshes itself from /.netlify/functions/campaign-total -->
 <section class="campaign on-light" id="campaign">
   <div class="campaign-inner reveal">
