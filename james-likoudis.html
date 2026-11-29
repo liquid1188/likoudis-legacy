@@ -102,6 +102,23 @@ blockquote.pull cite{font-size:.68rem;letter-spacing:.12em;text-transform:upperc
 .jl-voice-attr{font-size:0.66rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);line-height:1.45}
 </style>
 </head>
+<style>
+/* James Likoudis page, Nov 29 2026 */
+@media(max-width:900px){
+ .bio-hero{padding-top:calc(72px + 2.5rem)!important}
+ .bio-hero-photo{display:flex;justify-content:center}
+ .bio-hero-photo img{max-width:340px;width:100%;margin:0 auto}
+}
+@media(max-width:600px){
+ .facts-bar-inner .fact-item:last-child{grid-column:1/-1}
+ .fact-item{border-right:none!important}
+}
+@media(max-width:760px){
+ .honors-grid{grid-template-columns:1fr!important}
+ .honors-grid > div{padding:1.4rem 1.25rem!important}
+ .roles-list{columns:1!important}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 <nav>
   <a href="./" class="nav-logo">
@@ -261,7 +278,7 @@ blockquote.pull cite{font-size:.68rem;letter-spacing:.12em;text-transform:upperc
       <h2 class="section-title" style="color:var(--navy);">A Legacy Acknowledged</h2>
       <div class="divider center"></div>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(200,169,110,0.1);" class="reveal">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(200,169,110,0.1);" class="reveal honors-grid">
       <div style="background:white;padding:2.5rem 2rem;border:1px solid var(--border);">
         <span style="font-size:0.58rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:0.75rem;">2020</span>
         <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:400;color:var(--navy);margin-bottom:0.5rem;">Honorary Doctor of Divinity</h3>
@@ -378,14 +395,14 @@ blockquote.pull cite{font-size:.68rem;letter-spacing:.12em;text-transform:upperc
 
     <div class="reveal" style="margin-top:3.5rem;">
       <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:400;color:var(--navy);margin-bottom:1.25rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border);">Selected Memberships &amp; Roles</h3>
-      <ul style="list-style:none;padding:0;margin:0;columns:2;column-gap:3rem;">
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Member, Aleteia Board of Experts</li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Fellow of Catholic Scholars; Society of Catholic Social Scientists</li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Contributing author, <em>Encyclopedia of Catholic Social Thought, Social Science, and Social Policy</em></li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Listed in the <em>American Catholic Who’s Who</em>, Bicentennial Edition (1976–77)</li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Vatican invitee, Pontifical Council for the Family, on “The Truth and Meaning of Human Sexuality”</li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>Appearances on EWTN Journey Home, Mother Angelica show, Geraldo, Phil Donahue</li>
-        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span>International lecturer — US, Canada, England, Australia, New Zealand, India, Estonia</li>
+      <ul class="roles-list" style="list-style:none;padding:0;margin:0;columns:2;column-gap:3rem;">
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Member, Aleteia Board of Experts</span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Fellow of Catholic Scholars; Society of Catholic Social Scientists</span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Contributing author, <em>Encyclopedia of Catholic Social Thought, Social Science, and Social Policy</em></span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Listed in the <em>American Catholic Who’s Who</em>, Bicentennial Edition (1976–77)</span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Vatican invitee, Pontifical Council for the Family, on “The Truth and Meaning of Human Sexuality”</span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;border-bottom:1px solid var(--border);display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>Appearances on EWTN Journey Home, Mother Angelica show, Geraldo, Phil Donahue</span></li>
+        <li style="font-size:0.82rem;color:var(--muted);padding:0.6rem 0;display:flex;gap:0.75rem;break-inside:avoid;"><span style="color:var(--gold);font-size:0.6rem;margin-top:4px;">✦</span><span>International lecturer — US, Canada, England, Australia, New Zealand, India, Estonia</span></li>
       </ul>
     </div>
 

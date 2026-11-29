@@ -223,6 +223,22 @@
   
 </style>
 </head>
+<style>
+/* Books page, Nov 29 2026 */
+.carry{max-width:960px;margin:0 auto;display:grid;grid-template-columns:260px 1fr;gap:4rem;align-items:center}
+@media(max-width:760px){.carry{grid-template-columns:1fr;gap:2rem;text-align:center}.carry img{max-width:220px;margin:0 auto}}
+@media(max-width:700px){
+ .featured-book{grid-template-columns:1fr!important}
+ .featured-book .book-cover{max-width:58%;margin:0 auto}
+ .titles-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.9rem!important}
+ .title-card{padding:1rem .75rem!important}
+ .title-card img{max-height:220px;width:auto!important;margin:0 auto}
+ .title-card h4,.title-card .title-name{font-size:.95rem!important}
+ .libraries-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1.25rem .75rem!important}
+ .libraries-grid img{width:56px!important;height:56px!important}
+}
+@media(max-width:360px){.libraries-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
@@ -298,54 +314,6 @@
       </div>
     </div>
 
-    <!-- To His Face -->
-    <div class="featured-book">
-      <div class="book-cover">
-        <a href="books/to-his-face">
-          <img src="images/book-to-his-face.jpg" alt="To His Face">
-        </a>
-      </div>
-      <div class="book-text">
-        <span class="section-label">By Andrew Likoudis &middot; New 2026</span>
-        <h2><a href="books/to-his-face" style="color:inherit;text-decoration:none;">To His Face</a></h2>
-        <p class="subtitle">Indefectibility &amp; the Problem of Dissent</p>
-        <div class="book-tags">
-          <span class="book-tag">Magisterium</span>
-          <span class="book-tag">Indefectibility</span>
-          <span class="book-tag">Theological Dissent</span>
-          <span class="book-tag">Tradition</span>
-        </div>
-        <p>When may a Catholic withhold assent from the teaching of the Church? Today, the question is pressed from opposite directions, by progressives who appeal to conscience and traditionalists who appeal to Tradition. Yet both, Andrew Likoudis argues, commit the same fundamental error.</p>
-        <p>Drawing on <em>Lumen Gentium</em>, <em>Dei Verbum</em>, and <em>Donum Veritatis</em>, alongside Newman, Aquinas, Congar, and Bellarmine, <em>To His Face</em> examines the authority of the Magisterium, the limits of theological dissent, and the Church&rsquo;s indefectibility as the foundation of trust in her teaching office. With a foreword by Robert Fastiggi and an afterword by Emmett O&rsquo;Regan.</p>
-        <a href="https://enroutebooksandmedia.com/tohisface/" class="btn-primary" target="_blank" style="margin-top:0.5rem;">En Route Books</a>
-        <a href="books/to-his-face" class="btn-primary" style="margin-top:0.5rem;margin-left:0.5rem;">Endorsements &rarr;</a>
-        <p style="margin-top:1rem;font-size:.92rem">Help send free copies to seminarians, teachers, and university libraries. <a href="https://gofund.me/73e1cf786" target="_blank" rel="noopener">Sponsor copies on GoFundMe &rarr;</a></p>
-      </div>
-    </div>
-
-    <!-- Faith in Crisis -->
-    <div class="featured-book">
-      <div class="book-cover">
-        <a href="https://enroutebooksandmedia.com/faithincrisis/" target="_blank">
-          <img src="images/IMG_5885.jpeg" alt="Faith in Crisis">
-        </a>
-      </div>
-      <div class="book-text">
-        <span class="section-label">Edited by Andrew Likoudis</span>
-        <h2><a href="books/faith-in-crisis" style="color:inherit;text-decoration:none;">Faith in Crisis</a></h2>
-        <p class="subtitle">Critical Dialogues in Catholic Traditionalism, Church Authority, and Reform</p>
-        <div class="book-tags">
-          <span class="book-tag">Ecclesiology</span>
-          <span class="book-tag">Magisterium</span>
-          <span class="book-tag">Traditionalism</span>
-          <span class="book-tag">Vatican II</span>
-        </div>
-        <p><em>Faith in Crisis</em> equips Catholics to navigate today's fiercest ecclesial debates. With a foreword by philosopher-statesman Rocco Buttiglione, the volume unfolds in three sections: <em>Traditionalism</em> — exposing the roots of fundamentalist rigor, private-revelation subcultures, and reactionary dissent; <em>Church Authority</em> — outlining papal primacy, collegiality, and the distinction between ordinary and extraordinary Magisterium; and <em>Reform</em> — revisiting Vatican II and the postconciliar reforms, synodality, ecumenism, and interreligious dialogue.</p>
-        <p>Amid a polarized media atmosphere and doctrinal fog, these essays offer the clarity and pastoral realism Catholics need to remain anchored in a Faith ever ancient, ever new.</p>
-        <a href="https://enroutebooksandmedia.com/faithincrisis/" class="btn-primary" target="_blank" style="margin-top:0.5rem;">Buy Online</a>
-      </div>
-    </div>
-
     <!-- Ending the Byzantine Greek Schism -->
     <div class="featured-book">
       <div class="book-cover">
@@ -375,7 +343,7 @@
   <div class="reveal" style="max-width:1100px;margin:0 auto;">
     <div style="text-align:center;margin-bottom:3rem;">
       <span class="section-label" style="color:var(--gold);">Watch</span>
-      <h2 class="section-title" style="color:var(--cream,#f4ede0);">The Books in Conversation</h2>
+      <h2 class="section-title" style="color:var(--cream,#f4ede0);">James Likoudis on His Books</h2>
       <div class="bw-rule"></div>
     </div>
     <div class="book-watch">
@@ -384,8 +352,8 @@
         <figcaption><span class="bw-k">James Likoudis on Kresta in the Afternoon</span><a class="bw-t" href="books/heralds-catholic-russia">Heralds of a Catholic Russia</a></figcaption>
       </figure>
       <figure>
-        <div class="bw-frame"><iframe src="https://www.youtube-nocookie.com/embed/8rT_Oz8JLdk" title="Andrew Likoudis on the Gospel Simplicity Podcast" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-        <figcaption><span class="bw-k">Andrew Likoudis on Gospel Simplicity</span><a class="bw-t" href="books/faith-in-crisis">Faith in Crisis</a><span class="bw-d">Magisterial authority and the traditionalist movement, with Austin Suggs</span></figcaption>
+        <div class="bw-frame"><iframe src="https://www.youtube-nocookie.com/embed/MHV_IyZWvb4" title="At the Origins of the Byzantine Greco-Slav Schism" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption><span class="bw-k">James Likoudis at Franciscan University of Steubenville</span><a class="bw-t" href="books/ending-byzantine-schism">Ending the Byzantine Greek Schism</a><span class="bw-d">At the origins of the Byzantine Greco-Slav schism</span></figcaption>
       </figure>
     </div>
     <p style="text-align:center;margin-top:3rem;"><a class="bw-more" href="videos">Explore the Video Archive</a></p>
@@ -411,36 +379,15 @@
 <section class="all-titles on-dark">
   <div class="all-titles-inner">
     <div style="text-align:center;">
-      <span class="section-label">Complete Catalog</span>
-      <h2 class="section-title" style="color:var(--cream);">The Published Legacy</h2>
+      <span class="section-label">The Catalog</span>
+      <h2 class="section-title" style="color:var(--cream);">More from the Library</h2>
     </div>
 
     <!-- CATEGORY 1: WRITTEN BY JAMES LIKOUDIS -->
     <div style="margin-top:3.5rem;">
       <h3 style="color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:2rem;text-align:center;margin:0 0 0.4rem;">Written by James Likoudis</h3>
-      <p style="text-align:center;color:rgba(244,237,224,0.6);font-family:'Jost',sans-serif;font-size:0.82rem;max-width:640px;margin:0 auto 2rem;">The original monographs and apologetic works authored by James Likoudis across seven decades of Catholic scholarship.</p>
+      <p style="text-align:center;color:rgba(244,237,224,0.6);font-family:'Jost',sans-serif;font-size:0.82rem;max-width:640px;margin:0 auto 2rem;">More of the monographs and apologetic works James Likoudis wrote across seven decades. The three above lead the list.</p>
       <div class="titles-grid">
-
-        <a href="books/divine-primacy" class="title-card">
-          <img src="images/the_divine_primacy.jpg" alt="The Divine Primacy of the Bishop of Rome and Modern Eastern Orthodoxy">
-          <h3>The Divine Primacy of the Bishop of Rome</h3>
-          <p class="card-byline">James Likoudis &middot; Emmaus Road, 2023</p>
-          <span class="buy-link">View details &rarr;</span>
-        </a>
-
-        <a href="books/pope-council-mass" class="title-card">
-          <img src="images/thepopethecouncilthemass.jpg" alt="The Pope, the Council, and the Mass">
-          <h3>The Pope, the Council, and the Mass</h3>
-          <p class="card-byline">James Likoudis &amp; K. D. Whitehead &middot; Emmaus Road, 2006</p>
-          <span class="buy-link">View details &rarr;</span>
-        </a>
-
-        <a href="books/ending-byzantine-schism" class="title-card">
-          <img src="images/book-ending-schism.jpg" alt="Ending the Byzantine Greek Schism">
-          <h3>Ending the Byzantine Greek Schism</h3>
-          <p class="card-byline">James Likoudis &middot; Emmaus Road / St. Paul Center, 2026</p>
-          <span class="buy-link">View details &rarr;</span>
-        </a>
 
         <a href="books/eastern-orthodoxy-see-of-peter" class="title-card">
           <img src="images/61OLMva27vL._SL1024_.jpg" alt="Eastern Orthodoxy and the See of Peter">
@@ -607,6 +554,20 @@
 </section>
 
 <!-- LIBRARIES -->
+<!-- THE SHELF -->
+<section class="on-light" style="padding:4.5rem 2rem;background:#fff;border-top:1px solid rgba(200,169,110,.35)">
+  <div style="max-width:520px;margin:0 auto;text-align:center" class="reveal">
+    <span class="section-label">The Work, So Far</span>
+    <div style="margin-top:2rem">
+      <img src="images/likoudis-shelf-2020-2025.jpg"
+           alt="A stack of books bearing the Likoudis name, published 2020 through 2025."
+           style="width:100%;height:auto;border-radius:4px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45)"
+           loading="lazy">
+    </div>
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:var(--muted);margin-top:1.75rem;line-height:1.6">The catalog, 2020–2025.</p>
+  </div>
+</section>
+
 <section class="libraries on-light" id="libraries" style="background:var(--ivory);">
   <div class="libraries-inner reveal">
     <span class="section-label">Library Holdings</span>
@@ -637,7 +598,7 @@
 
 <!-- CTA -->
 <section style="background:var(--navy);padding:6rem 2rem;">
-  <div style="max-width:960px;margin:0 auto;display:grid;grid-template-columns:260px 1fr;gap:4rem;align-items:center;" class="reveal">
+  <div class="carry reveal">
     <img src="images/lik-bw-young.jpg"
          alt="James Likoudis"
          style="width:100%;object-fit:cover;object-position:top center;filter:sepia(10%);border:1px solid rgba(200,169,110,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.4);">
@@ -645,7 +606,7 @@
       <span class="section-label" style="opacity:1;">Carry the Work Forward</span>
       <h2 class="section-title" style="color:var(--cream);">Seventy Years of Catholic Scholarship</h2>
       <p style="color:rgba(244,237,224,0.88);line-height:1.85;font-size:0.95rem;margin:1.5rem 0 2.5rem;">Your gift supports the translation, editing, digitization, and distribution of Dr. Likoudis's writings — ensuring this scholarship reaches the next generation of Catholic scholars and lay faithful.</p>
-      <a href="donate" class="btn-primary">Support the Foundation</a>
+      <a href="donate" class="btn-primary">Make a Gift to the Foundation</a>
     </div>
   </div>
 </section>

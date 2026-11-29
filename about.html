@@ -87,6 +87,20 @@
 }
 </style>
 </head>
+<style>
+/* About page, Nov 29 2026 */
+@media(min-width:901px){.programs-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.programs-grid .program-card{grid-column:span 2}.programs-grid .program-card:nth-child(4){grid-column:2/span 2}}
+@media(max-width:900px){
+ .about-mission .section-label,.about-mission .section-title{text-align:center;display:block}
+ .about-mission .divider{margin-left:auto;margin-right:auto}
+ .about-mission a.btn-primary{display:block;max-width:260px;margin:0 auto;text-align:center}
+ .about-mission div[style*="margin-top:2rem"]{text-align:center}
+ .stat-row{justify-items:center;text-align:center}
+ .stat{text-align:center}
+ .patron-ctas{justify-content:center;align-items:center;text-align:center}
+ .patron-ctas a{margin-left:auto;margin-right:auto}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
@@ -116,11 +130,11 @@
   <div class="about-grid">
     <div class="reveal">
       <span class="section-label">Our Mission</span>
-      <h2 class="section-title" style="color:var(--navy);">A Foundation for the Long Work of Unity</h2>
+      <h2 class="section-title" style="color:var(--navy);">A Foundation for the<br>Long Work of Unity</h2>
       <div class="divider"></div>
       <p>The Likoudis Legacy Foundation is a 501(c)(3) research institute founded in 2023 to advance Catholic-Orthodox ecumenism, interreligious dialogue, and Catholic formation — and to carry forward the intellectual legacy of James Likoudis, one of the most consequential American Catholic lay theologians of the twentieth century. We operate through scholarship, publication, education, and direct service to dioceses and the wider Church.</p>
       <p>Likoudis devoted more than seventy years to a single, coherent project: the reunion of the Eastern Orthodox and Catholic Churches. He argued, documented, and testified to the possibility of that reunion — through books, essays, lectures, and decades of correspondence with Orthodox clergy and scholars. His work helped define what serious ecumenism looked like at the level of the laity.</p>
-      <p>The Foundation carries that project forward through scholarship, publication, education, and institutional bridge-building. We are directed by Andrew Likoudis, James's grandson, and governed by a board of theologians, academics, and Catholic intellectuals committed to the magisterial center.</p>
+      <p>The Foundation carries that project forward through scholarship, publication, education, and institutional bridge-building. We are directed by Andrew Likoudis, James's grandson, and governed by a board of scholars and Catholic intellectuals committed to the magisterial center.</p>
       <div style="margin-top:2rem;">
         <a href="team" class="btn-primary">Meet the Team</a>
       </div>
@@ -129,7 +143,7 @@
       <div class="pillar">
         <p class="pillar-num">I.</p>
         <h3>Ecumenical &amp; Interreligious Dialogue</h3>
-        <p>Starting from the Church's own center — inter-Catholic unity and the defense of the magisterial center are the precondition for credible ecumenism. From there: Catholic-Orthodox reunion, the primary focus James Likoudis gave his life to; then the wider interreligious dialogue Vatican II opened. <em>Programs: Orientale Lumen conference, Kydones Review, Eastern Catholic canonical clarity initiative, Cornelius à Lapide translation project.</em></p>
+        <p>Starting from the Church's own center — inter-Catholic unity and the defense of the magisterial center are the precondition for credible ecumenism. From there: Catholic-Orthodox reunion, the primary focus James Likoudis gave his life to; then the wider interreligious dialogue Vatican II opened. <em>Programs: Orientale Lumen conference, Kydones Review, Eastern Catholic canonical clarity initiative.</em></p>
       </div>
       <div class="pillar">
         <p class="pillar-num">II.</p>
@@ -177,19 +191,7 @@
   </div>
 </section>
 
-<!-- THE SHELF -->
-<section class="on-light" style="padding:6rem 2rem;background:var(--ivory)">
-  <div style="max-width:760px;margin:0 auto;text-align:center" class="reveal">
-    <span class="section-label">The Work, So Far</span>
-    <div style="margin-top:2rem">
-      <img src="images/likoudis-shelf-2020-2025.jpg"
-           alt="A stack of books bearing the Likoudis name, published 2020 through 2025."
-           style="width:100%;height:auto;border-radius:4px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45)"
-           loading="lazy">
-    </div>
-    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;color:var(--muted);margin-top:1.75rem;line-height:1.6">The catalog, 2020–2025.</p>
-  </div>
-</section>
+
 
 <!-- PROGRAMS -->
 <section class="programs on-light">
@@ -218,12 +220,6 @@
         <h3>LLF Book Club</h3>
         <p>A guided reading program on Catholic theology and ecumenism, led by Liz Moncada Sandoval. Currently reading James Likoudis's <em>The Divine Primacy of the Bishop of Rome</em>.</p>
         <a href="bookclub" class="program-link">Join the program →</a>
-      </div>
-      <div class="program-card reveal">
-        <div class="program-icon">✦</div>
-        <h3>Cornelius à Lapide Project</h3>
-        <p>A translation pipeline producing the first complete English rendering of Cornelius à Lapide's 21-volume <em>Commentaria in Scripturam Sacram</em> — one of the great undiscovered resources of the Catholic exegetical tradition.</p>
-        <a href="get-involved" class="program-link">Support the project →</a>
       </div>
       <div class="program-card reveal reveal-delay-1">
         <div class="program-icon">✦</div>
