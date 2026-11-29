@@ -1638,3 +1638,4 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .close-line{color:rgba(244,237,224,.92);font-size:1.05rem;line-height:1.6;margin:0 0 1.75rem;text-shadow:0 1px 10px rgba(0,0,0,.5)}
 .close-credit{position:absolute;right:1rem;bottom:.6rem;font-size:.68rem;color:rgba(244,237,224,.6)}
 @media(max-width:600px){.close-band{min-height:380px}.close-credit{left:0;right:0;text-align:center}}
+.purpose-pillars>.why-lead{font-size:.95rem;color:var(--muted);line-height:1.85;margin:0 0 2rem;padding-bottom:1.75rem;border-bottom:1px solid rgba(200,169,110,.45)}
