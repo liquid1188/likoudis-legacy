@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', () => {
         '<div class="llf-promo-body">' +
           '<p class="llf-promo-eyebrow">GivingTuesday \u00B7 December 1</p>' +
           '<h3 class="llf-promo-title">Help us raise $5,000</h3>' +
-          '<p class="llf-promo-sub">To launch The Kydones Review, fund research micro-grants, and build the Fellows Program.</p>' +
+          '<p class="llf-promo-sub">To launch The Kydones Review, fund research micro-grants, and launch the Peter and Paul Lecture.</p>' +
           '<div class="llf-promo-actions">' +
             '<a class="llf-promo-btn llf-promo-btn-gold" href="/givingtuesday">See the Campaign</a>' +
             '<a class="llf-promo-btn llf-promo-btn-navy" href="https://donate.stripe.com/8x200beyMgHugS84Xla3u00?client_reference_id=givingtuesday-2026" target="_blank" rel="noopener">Give Now</a>' +
