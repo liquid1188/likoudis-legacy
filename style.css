@@ -638,3 +638,5 @@ footer{margin-bottom:0}
 .footer-credit a:hover{color:var(--gold)}
 .view-toggle{background:none;border:1px solid rgba(200,169,110,.4);color:rgba(244,237,224,.7);font:inherit;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .9rem;border-radius:999px;cursor:pointer}
 .view-toggle[hidden]{display:none}
+/* no dark blue links on dark grounds, Nov 29 2026 */
+.on-dark p a:not([class]),.on-dark li a:not([class]),.on-dark dd a:not([class]),[style*="background:var(--navy"] p a:not([class]){color:var(--gold)!important;text-decoration:underline;text-underline-offset:3px}

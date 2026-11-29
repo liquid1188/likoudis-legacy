@@ -31,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css?v=20261129e">
+<link rel="stylesheet" href="style.css?v=20261129f">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   img, video, iframe { max-width: 100% !important; }
@@ -127,6 +127,24 @@
 .planned-card a{color:var(--gold)!important;text-decoration:underline;text-underline-offset:3px}
 .planned-card h3{font-size:1.3rem!important}
 @media(max-width:700px){.planned-grid{grid-template-columns:1fr!important;gap:.75rem!important}.planned-card{padding:1.25rem 1.15rem!important}.planned-card p{font-size:.88rem;line-height:1.6}}
+</style>
+<style>
+/* specific gifts grid, Nov 29 2026 */
+.specific-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1rem!important;max-width:1140px;margin:2.5rem auto 0!important}
+.specific-grid .tier-card{display:flex!important;flex-direction:column;padding:1.75rem 1.5rem!important;border:1px solid rgba(200,169,110,.35)!important;border-top:3px solid var(--gold)!important;background:rgba(255,255,255,.03)!important;border-radius:6px;margin:0!important}
+.specific-grid .tier-card p{flex:1;font-size:.88rem!important;line-height:1.6!important}
+.specific-grid .tier-btns{margin-top:1.25rem!important}
+.specific-grid .btn-monthly{display:block;text-align:center;white-space:nowrap}
+@media(max-width:1000px){.specific-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){.specific-grid{grid-template-columns:1fr!important;gap:.75rem!important}.specific-grid .tier-card{display:grid!important;grid-template-columns:auto 1fr;column-gap:1rem;padding:1.25rem 1.15rem!important}.specific-grid .tier-amount{grid-row:1;grid-column:1;margin:0!important;font-size:1.6rem!important;align-self:baseline}.specific-grid .tier-card h3{grid-row:1;grid-column:2;margin:0!important;align-self:baseline}.specific-grid .tier-card p,.specific-grid .tier-btns{grid-column:1/-1}.specific-grid .tier-card p{margin:.6rem 0 0!important}}
+</style>
+<style>
+/* underwriting tiers and specific gifts on phones, Nov 29 2026 */
+.uw-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;max-width:1140px;margin:2.5rem auto 0;text-align:left}
+.uw-card{background:#fff;border:1px solid rgba(200,169,110,.4);border-top:3px solid var(--gold);padding:1.6rem 1.4rem;border-radius:6px;box-shadow:0 12px 26px -20px rgba(14,27,46,.35)}
+.uw-card p{margin:0}
+@media(max-width:1000px){.uw-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.uw-grid{grid-template-columns:1fr;gap:.75rem}.uw-card{padding:1.2rem 1.15rem}.specific-grid .tier-card p{flex:none!important}}
 </style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
@@ -302,11 +320,10 @@ html{scroll-padding-top:90px}
     <div class="reveal" style="text-align:center;">
       <span class="section-label">One-Time Gifts</span>
       <h2 class="section-title" style="color:var(--cream);">Give Something Specific</h2>
-      <p style="color:rgba(244,237,224,.75);font-size:.9rem;max-width:620px;margin:1rem auto 0;">Each button opens its own checkout at the amount shown, so your gift is recorded for the project you chose.</p>
       <div class="divider center"></div>
-      <p style="color:rgba(244,237,224,0.85);font-size:0.9rem;margin-top:0.5rem;max-width:640px;margin-left:auto;margin-right:auto;">Concrete gifts for donors who want to fund a particular piece of the work. Each gift goes directly to the named project.</p>
+      <p style="color:rgba(244,237,224,0.85);font-size:0.98rem;margin-top:0.5rem;max-width:620px;margin-left:auto;margin-right:auto;">Fund one piece of the work. Each button opens its own checkout at the amount shown, so your gift goes to the project you chose.</p>
     </div>
-    <div class="tiers-grid">
+    <div class="tiers-grid specific-grid">
       <div class="tier-card reveal reveal-delay-1">
         <div class="tier-amount">$35</div>
         <h3>A Book in a Seminary Library</h3>
@@ -322,7 +339,7 @@ html{scroll-padding-top:90px}
       <div class="tier-card reveal">
         <div class="tier-amount">$500</div>
         <h3>A Kydones Review Issue</h3>
-        <p>Underwrite the production cost of one issue of the Kydones Review — editing, design, and distribution. Named in the issue's front matter if you wish.</p>
+        <p>Underwrite the editing, design, and distribution of one issue of the Kydones Review. Named in the issue's front matter if you wish.</p>
         <div class="tier-btns"><a href="https://donate.stripe.com/5kQ7sDcqEdvi0Ta75ta3u0q" target="_blank" class="btn-monthly">Give This Gift</a></div>
       </div>
       <div class="tier-card reveal reveal-delay-1">
@@ -343,31 +360,31 @@ html{scroll-padding-top:90px}
     <span class="section-label">Corporate &amp; Institutional Partners</span>
     <h2 class="section-title" style="color:var(--navy);">Underwrite a Foundation Conference</h2>
     <div class="divider center"></div>
-    <p style="margin-top:1.5rem;">A full conference ticket covers venue, catering, speaker hotel rooms, and travel — typically <strong>$250 per seat</strong>. For every scholar, seminarian, or parish priest we ask to pay that price, there are a dozen more we would like to invite but cannot.</p>
-    <p style="margin-top:1rem;">Corporate and institutional partners make the difference. The Foundation has taken part in conferences such as Orientale Lumen XXX and intends to host its own. A single underwriting commitment can reduce ticket prices, open the room to students at no cost, and keep a Foundation conference accessible to the people it is meant to serve. In exchange, partners who wish it receive recognition at the conference, in print, and online.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:3rem 0 2rem;text-align:left;">
-      <div style="padding:1.75rem;border:1px solid rgba(200,169,110,0.25);background:#fff;">
+    <p style="margin-top:1.5rem;">A full conference ticket covers venue, catering, speaker hotel rooms, and travel, typically <strong>$250 per seat</strong>. For every scholar, seminarian, or parish priest we ask to pay that price, there are a dozen more we would like to invite but cannot.</p>
+    <p style="margin-top:1rem;">Corporate and institutional partners make the difference. The Foundation has taken part in Catholic-Orthodox conferences and intends to host its own. A single underwriting commitment can reduce ticket prices, open the room to students at no cost, and keep a Foundation conference accessible to the people it is meant to serve. In exchange, partners who wish it receive recognition at the conference, in print, and online.</p>
+    <div class="uw-grid">
+      <div class="uw-card">
         <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);">$500</div>
         <div style="font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.25rem 0 0.75rem;">Friend</div>
         <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;">Name or logo listed in the conference program. Underwrites two subsidized seats.</p>
       </div>
-      <div style="padding:1.75rem;border:1px solid rgba(200,169,110,0.25);background:#fff;">
+      <div class="uw-card">
         <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);">$1,000</div>
         <div style="font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.25rem 0 0.75rem;">Supporter</div>
         <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;">Logo in program and on conference website. Two complimentary seats. Underwrites four subsidized seats.</p>
       </div>
-      <div style="padding:1.75rem;border:1px solid rgba(200,169,110,0.25);background:#fff;">
+      <div class="uw-card">
         <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);">$2,500</div>
         <div style="font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.25rem 0 0.75rem;">Session Partner</div>
         <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;">Logo placement. Four complimentary seats. Recognition from the lectern. Twelve subsidized seats.</p>
       </div>
-      <div style="padding:1.75rem;border:1px solid rgba(200,169,110,0.25);background:#fff;">
+      <div class="uw-card">
         <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--gold);">$5,000+</div>
         <div style="font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.25rem 0 0.75rem;">Presenting Partner</div>
         <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;">Name alongside the Foundation on conference materials. Prominent signage. Six complimentary seats. Speaker dinner invitation. Terms individually discussed.</p>
       </div>
     </div>
-    <p style="margin-top:1rem;">Every underwriting dollar goes first to reducing ticket prices. Branding and recognition are offered but never required — partners who wish to remain anonymous are welcome to do so.</p>
+    <p style="margin-top:1rem;">Every underwriting dollar goes first to reducing ticket prices. Branding and recognition are offered but never required, and partners who wish to remain anonymous are welcome to do so.</p>
     <a href="mailto:alikoudis@likoudislegacy.com?subject=Conference%20Underwriting%20Inquiry" class="btn-primary" style="margin-top:2rem;">Discuss a Partnership</a>
   </div>
 </section>
