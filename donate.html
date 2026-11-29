@@ -93,6 +93,21 @@
 .give-methods-full{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:.75rem!important}
 @media(max-width:700px){.give-method-card{padding:1.1rem .5rem!important;gap:.5rem!important}.give-method-card img{width:44px!important;height:44px!important}.give-method-card p{font-size:.68rem!important;word-break:break-word}}
 </style>
+<style>
+/* Where the Money Goes, Nov 29 2026 */
+.money-cols{max-width:980px;margin:2.5rem auto 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1.5rem;align-items:stretch}
+.money-card{background:#fff;border:1px solid rgba(200,169,110,.45);border-top:3px solid var(--gold);padding:2rem 2.1rem;box-shadow:0 14px 30px -22px rgba(14,27,46,.35)}
+.money-next{border-top-color:var(--navy);display:flex;flex-direction:column}
+.money-note{font-size:.92rem;line-height:1.6;color:#5a5149;margin:1.25rem 0 0;padding-top:1.1rem;border-top:1px solid rgba(200,169,110,.35)}
+.money-link{margin-top:auto;padding-top:1.2rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);text-decoration:none;align-self:flex-start;border-bottom:1px solid var(--gold)}
+.money-card h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.55rem;color:var(--navy);margin:0 0 1.1rem}
+.money-card ul{list-style:none;margin:0;padding:0}
+.money-card li{position:relative;padding:.7rem 0 .7rem 1.4rem;border-top:1px solid rgba(200,169,110,.25);font-size:.95rem;line-height:1.55;color:#3b3430}
+.money-card li:first-child{border-top:0;padding-top:0}
+.money-card li:before{content:"";position:absolute;left:0;top:1.25rem;width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.money-card li:first-child:before{top:.55rem}
+@media(max-width:800px){.money-cols{grid-template-columns:1fr;gap:1rem}.money-card{padding:1.5rem 1.35rem}}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
@@ -235,28 +250,29 @@ html{scroll-padding-top:90px}
 <section class="impact on-light" style="background:var(--cream);">
   <div class="impact-inner">
     <div class="reveal" style="text-align:center;">
-      <span class="section-label">Costs We Cover</span>
       <h2 class="section-title" style="color:var(--navy);">Where the Money Goes</h2>
       <div class="divider center"></div>
     </div>
-    <div style="max-width:800px;margin:0 auto;">
-      <div style="margin-bottom:3rem;">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);font-weight:400;margin-bottom:1.25rem;letter-spacing:0.03em;">Sustaining the Work</h3>
-        <div class="impact-grid">
-          <div class="impact-item reveal"><p>Preserving and digitizing James Likoudis's archival writings and correspondence</p></div>
-          <div class="impact-item reveal reveal-delay-1"><p>Publishing and distributing the Kydones Review</p></div>
-          <div class="impact-item reveal reveal-delay-2"><p>Funding Fellow stipends and graduate research grants</p></div>
-          <div class="impact-item reveal"><p>Producing courses and educational materials for parishes and dioceses</p></div>
-          <div class="impact-item reveal reveal-delay-1"><p>Hosting conferences and academic symposia</p></div>
-          <div class="impact-item reveal reveal-delay-2"><p>Web hosting, compliance, and operational costs</p></div>
-        </div>
+    <div class="money-cols">
+      <div class="money-card reveal">
+        <h3>Sustaining the Work</h3>
+        <ul>
+          <li>Publishing and distributing <em>The Kydones Review</em></li>
+          <li>Fellow stipends and graduate research grants</li>
+          <li>Preserving and digitizing James Likoudis&rsquo;s writings and correspondence</li>
+          <li>Courses and materials for parishes and dioceses</li>
+          <li>Conferences and academic symposia</li>
+          <li>Web hosting, compliance, and operating costs</li>
+        </ul>
       </div>
-      <div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--navy);font-weight:400;margin-bottom:1.25rem;letter-spacing:0.03em;">Building Toward</h3>
-        <div class="impact-grid">
-          <div class="impact-item reveal"><p>Commissioning a comprehensive biography of James Likoudis</p></div>
-          <div class="impact-item reveal reveal-delay-1"><p>Endowing the James Likoudis Professorial Chair at a Catholic university</p></div>
-        </div>
+      <div class="money-card money-next reveal reveal-delay-1">
+        <h3>Building Toward</h3>
+        <ul>
+          <li>Endowing the James Likoudis Professorial Chair at a Catholic university</li>
+          <li>Commissioning a full biography of James Likoudis</li>
+        </ul>
+        <p class="money-note">Larger gifts, bequests, and gifts of stock can be directed to these long-term goals.</p>
+        <a class="money-link" href="#major-planned">Major and planned giving &rarr;</a>
       </div>
     </div>
   </div>
