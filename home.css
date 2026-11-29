@@ -1578,3 +1578,13 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .rc-faces img{width:clamp(84px,30cqi,122px)!important;height:auto!important;aspect-ratio:1;border-radius:50%;border:2px solid #c8a96e;box-shadow:0 0 0 3px #1f2a3c;object-fit:cover;opacity:1!important;transform:none!important}
 .rc-cap{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(.82rem,3.9cqi,1rem);line-height:1.3;color:#c8a96e;text-align:center}
 .rc-ban{container-type:inline-size}
+/* Kydones card: shorter on desktop, text uses the full column */
+@media(min-width:901px){
+.kyd-feat{padding-top:48px!important;padding-bottom:48px!important}
+.kyd-inner{padding:2.25rem 2.75rem!important;gap:3rem!important;align-items:center!important}
+.kyd-copy>p:not(.kyd-status){max-width:none!important;margin-bottom:.75rem!important;line-height:1.75!important}
+.kyd-status{margin:.9rem 0 1.1rem!important}
+.kyd-facts{display:grid;grid-template-columns:1fr 1.5fr;column-gap:2rem;margin-top:1.25rem!important}
+.kyd-facts div{grid-template-columns:1fr!important;gap:.3rem!important;padding:.85rem 0!important}
+.kyd-ctas{margin-top:1.4rem!important;align-items:center}
+}
