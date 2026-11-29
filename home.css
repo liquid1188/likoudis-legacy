@@ -1617,3 +1617,7 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .jl-video figcaption{color:#4a5363!important;font-size:.95rem!important;line-height:1.6!important}
 @media(min-width:769px){.jl-band .jl-links{justify-content:flex-start!important}.jl-band-r{text-align:left}}
 @media(max-width:768px){.jl-band .jl-meta{letter-spacing:.1em;font-size:.64rem}}
+/* Why Now: Nicaea photo at the top of the right column */
+.why-photo{margin:0 0 2rem}
+.why-photo img{display:block;width:100%;height:auto;border:1px solid rgba(200,169,110,.35)}
+.why-photo figcaption{font-size:.82rem;line-height:1.5;color:#4a5363;margin-top:.55rem}
