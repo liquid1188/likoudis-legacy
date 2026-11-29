@@ -1496,3 +1496,20 @@
  -webkit-mask-image:radial-gradient(ellipse 420px 470px at 50% 140px,transparent 0%,transparent 22%,rgba(0,0,0,.7) 42%,rgba(0,0,0,.55) 65%,transparent 92%);mask-image:radial-gradient(ellipse 420px 470px at 50% 140px,transparent 0%,transparent 22%,rgba(0,0,0,.7) 42%,rgba(0,0,0,.55) 65%,transparent 92%)}
 .hero-shade{z-index:-1}
 @media(max-width:768px){.hero-ring{background-size:480px auto;background-position:calc(50% + 2px) calc(122px - 363px);-webkit-mask-image:radial-gradient(ellipse 240px 280px at 50% 122px,transparent 0%,transparent 22%,rgba(0,0,0,.7) 42%,rgba(0,0,0,.55) 65%,transparent 92%);mask-image:radial-gradient(ellipse 240px 280px at 50% 122px,transparent 0%,transparent 22%,rgba(0,0,0,.7) 42%,rgba(0,0,0,.55) 65%,transparent 92%)}}
+
+/* James Likoudis section: Honored in Print stacked above the conversion story, both centered */
+.jl-pair{grid-template-columns:1fr;gap:3.25rem;max-width:820px}
+.jl-print{text-align:center}
+.jl-links{justify-content:center}
+.jl-video{max-width:780px;width:100%;margin:0 auto;padding-top:3rem;border-top:1px solid rgba(200,169,110,.45)}
+.jl-video>.jl-sub{text-align:center}
+.jl-video figcaption{text-align:center}
+@media(max-width:768px){.jl-pair{gap:2.25rem}.jl-video{padding-top:2.25rem}}
+
+/* Honored in Print inside the portrait section, under the bio */
+.james-home .jl-print{text-align:left;margin-top:2rem;padding-top:1.6rem;border-top:1px solid rgba(200,169,110,.45)}
+.james-home .jl-print .jl-sub{font-size:1.35rem;margin-bottom:.4rem}
+.james-home .jl-print .latest-body{font-size:1rem;line-height:1.7;margin:0 0 1rem}
+.james-home .jl-links{justify-content:flex-start}
+.jl-video{border-top:0;padding-top:0}
+@media(max-width:768px){.james-home .jl-print{text-align:center}.james-home .jl-links{justify-content:center}}
