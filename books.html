@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -30,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   img, video, iframe { max-width: 100% !important; }
@@ -239,6 +240,21 @@
 }
 @media(max-width:360px){.libraries-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 </style>
+<style>
+/* Books page phones, Nov 29 2026 b */
+@media(max-width:700px){
+ .featured{padding:4rem 1.25rem!important}
+ .featured-book,.featured-book:nth-child(even){grid-template-columns:34% 1fr!important;gap:1rem!important;align-items:start;padding:1.6rem 0!important}
+ .featured-book .book-cover,.featured-book:nth-child(even) .book-cover{order:0!important;max-width:none!important;margin:0!important}
+ .featured-book .book-cover img{max-width:100%!important;width:100%}
+ .featured-book:nth-child(even) .book-text{order:1!important}
+ .featured-book .book-text h2{font-size:1.35rem!important;line-height:1.15;margin:.2rem 0 .3rem}
+ .featured-book .book-text .subtitle{font-size:.85rem;margin-bottom:.4rem}
+ .featured-book .book-tags{display:none}
+ .featured-book .book-text>p:not(.subtitle){display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:.85rem;line-height:1.55;margin-bottom:.4rem}
+ .featured-book .btn-primary{padding:.55rem .9rem!important;font-size:.6rem!important}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
@@ -268,7 +284,7 @@
 <section class="featured on-light">
   <div class="featured-inner">
     <div style="text-align:center;margin-bottom:4rem;">
-      <h2 class="section-title" style="color:var(--navy);">Essential Reading</h2>
+      <h2 class="section-title" style="color:var(--navy);">Start with These Three</h2>
     </div>
 
     <!-- The Divine Primacy -->
@@ -510,7 +526,7 @@
 <section class="on-light" style="background:#fff;padding:6rem 2rem;border-top:1px solid var(--border);">
   <div style="max-width:1040px;margin:0 auto;">
     <div class="reveal" style="text-align:center;margin-bottom:3rem;">
-      <span class="section-label">Beyond the Trilogy</span>
+      <span class="section-label">Shorter Works</span>
       <h2 class="section-title" style="color:var(--navy);">Forewords, Contributions &amp; Other Works</h2>
       <div class="divider center"></div>
       <p style="max-width:660px;margin:1.25rem auto 0;color:var(--muted);font-size:0.95rem;line-height:1.7;">Across seven decades, James Likoudis also wrote, co-authored, edited, and introduced a wide range of works on the family, education, the liturgy, and the Catholic intellectual life. Many are now out of print; several are slated for new editions under the Foundation.</p>
@@ -571,7 +587,7 @@
 <section class="libraries on-light" id="libraries" style="background:var(--ivory);">
   <div class="libraries-inner reveal">
     <span class="section-label">Library Holdings</span>
-      <h2 class="section-title" style="color:var(--navy);">On the Shelves of the World's Premier Libraries</h2>
+      <h2 class="section-title" style="color:var(--navy);">Where His Books Are Held</h2>
     <p class="libraries-sub">From Oxford to the Library of Congress, James Likoudis' works sit where scholars look first.</p>
     <div class="libraries-grid">
       <div class="lib-item"><img src="images/libraries/oxford.png" alt="Oxford"><span class="lib-name">Oxford</span></div>
@@ -599,12 +615,12 @@
 <!-- CTA -->
 <section style="background:var(--navy);padding:6rem 2rem;">
   <div class="carry reveal">
-    <img src="images/lik-bw-young.jpg"
+    <img src="images/lik-headshot-formal.jpg"
          alt="James Likoudis"
          style="width:100%;object-fit:cover;object-position:top center;filter:sepia(10%);border:1px solid rgba(200,169,110,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.4);">
     <div>
-      <span class="section-label" style="opacity:1;">Carry the Work Forward</span>
-      <h2 class="section-title" style="color:var(--cream);">Seventy Years of Catholic Scholarship</h2>
+      <span class="section-label" style="opacity:1;">Make a Gift</span>
+      <h2 class="section-title" style="color:var(--cream);">Keep His Books in Print</h2>
       <p style="color:rgba(244,237,224,0.88);line-height:1.85;font-size:0.95rem;margin:1.5rem 0 2.5rem;">Your gift supports the translation, editing, digitization, and distribution of Dr. Likoudis's writings — ensuring this scholarship reaches the next generation of Catholic scholars and lay faithful.</p>
       <a href="donate" class="btn-primary">Make a Gift to the Foundation</a>
     </div>
@@ -622,7 +638,7 @@
   <div id="capture-success" style="display:none;color:var(--gold, #c8a96e);margin-top:0.75rem;">
     <span style="font-size:1.1rem;">✓</span>&ensp;You're subscribed. Welcome.
   </div>
-  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">No spam. Unsubscribe anytime.</p>
+  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">Unsubscribe anytime.</p>
 </section>
 <script>
 (function(){
@@ -666,7 +682,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 <script src="main.js?v=20261127"></script>
 </body>

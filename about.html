@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -30,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   img, video, iframe { max-width: 100% !important; }
@@ -95,8 +96,15 @@
  .about-mission .divider{margin-left:auto;margin-right:auto}
  .about-mission a.btn-primary{display:block;max-width:260px;margin:0 auto;text-align:center}
  .about-mission div[style*="margin-top:2rem"]{text-align:center}
- .stat-row{justify-items:center;text-align:center}
+ .stat-row{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem .5rem!important;justify-items:center;text-align:center}
  .stat{text-align:center}
+ .stat-num{font-size:2.2rem}
+ .stat-label{font-size:.62rem;letter-spacing:.08em}
+ .program-card{display:grid!important;grid-template-columns:1.4rem 1fr;column-gap:.6rem;row-gap:.35rem!important;padding:1.4rem 1.25rem!important}
+ .program-card>*{grid-column:2}
+ .program-card .program-icon{grid-column:1;grid-row:1;font-size:1rem;line-height:1.5}
+ .program-card h3{grid-row:1}
+ .programs-grid{gap:.75rem!important}
  .patron-ctas{justify-content:center;align-items:center;text-align:center}
  .patron-ctas a{margin-left:auto;margin-right:auto}
 }
@@ -169,7 +177,7 @@
            >
     </div>
     <div class="reveal reveal-delay-1">
-      <span class="section-label">Our Patron</span>
+      <span class="section-label">Our Namesake</span>
       <h2 class="section-title" style="color:var(--cream);">Dr. James Likoudis<br><em>(1928–2024)</em></h2>
       <div class="divider"></div>
       <p>James Likoudis was born in 1928 in Lackawanna, New York, to a Greek Orthodox family. He converted to Catholicism in 1952 and spent the next seven decades pursuing a single conviction: that the reunion of Eastern and Western Christendom was not merely possible, but necessary — and that it demanded honest, patient, patristically grounded argument rather than diplomatic vagueness.</p>
@@ -197,8 +205,8 @@
 <section class="programs on-light">
   <div class="programs-inner">
     <div class="reveal" style="text-align:center;">
-      <span class="section-label">What We Do</span>
-      <h2 class="section-title" style="color:var(--navy);">Our Programs</h2>
+      <span class="section-label">Programs</span>
+      <h2 class="section-title" style="color:var(--navy);">What the Foundation Runs</h2>
       <div class="divider center"></div>
       <p style="max-width:620px;margin:1.25rem auto 0;color:var(--muted);font-size:0.95rem;line-height:1.85;">The Foundation operates across publication, education, translation, and institutional dialogue — each program rooted in the same conviction that drove James Likoudis: that good scholarship serves the Church.</p>
     </div>
@@ -240,8 +248,8 @@
 <!-- NETWORK -->
 <section class="network on-dark">
   <div class="network-inner reveal">
-    <span class="section-label">Our Reach</span>
-    <h2 class="section-title" style="color:var(--cream);">A Distinguished Network</h2>
+    <span class="section-label">Friends of the Work</span>
+    <h2 class="section-title" style="color:var(--cream);">Scholars, Bishops, and Libraries</h2>
     <div class="divider center"></div>
     <p>The Foundation's work is supported by an esteemed network of bishops, cardinals, seminary professors, and research fellows from premier institutions. Raymond Cardinal Burke, the late Alice von Hildebrand, and Dr. Scott Hahn are among those who have praised the work of James Likoudis. His books are held in the collections of Oxford, Harvard, Princeton, the British Library, the Library of Congress, and dozens of Catholic seminaries worldwide.</p>
     <p>The Foundation's board and advisory council include leading scholars in dogmatic theology, philosophy, and Catholic social science — drawn from Sacred Heart Major Seminary, Franciscan University of Steubenville, and beyond.</p>
@@ -361,8 +369,8 @@
 </section>
 <section class="about-give on-light">
   <div class="about-give-inner reveal">
-    <span class="section-label">Support the Work</span>
-    <h2 class="section-title" style="color:var(--navy);">Honor the Legacy.<br>Advance the Work.</h2>
+    <span class="section-label">Make a Gift</span>
+    <h2 class="section-title" style="color:var(--navy);">Every Gift Goes to the Work</h2>
     <div class="divider center"></div>
     <p>James Likoudis spent seventy years making the case that Catholic intellectual life is worth defending — in print, in correspondence, in town halls, and before cameras. The Foundation exists to carry that work forward. Your gift supports the translation, publication, and distribution of his writings, and the formation of the scholars who will build on them.</p>
     <a href="donate" class="btn-primary">Make a Gift</a>
@@ -380,7 +388,7 @@
   <div id="capture-success" style="display:none;color:var(--gold, #c8a96e);margin-top:0.75rem;">
     <span style="font-size:1.1rem;">✓</span>&ensp;You're subscribed. Welcome.
   </div>
-  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">No spam. Unsubscribe anytime.</p>
+  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">Unsubscribe anytime.</p>
 </section>
 <script>
 (function(){
@@ -424,7 +432,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 <script src="main.js?v=20261127"></script>
 </body>

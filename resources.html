@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -25,7 +26,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=3">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   .rs-hero { background: var(--navy); padding: 9rem 2rem 6rem; text-align: center; }
@@ -53,6 +54,19 @@
   @media(max-width:640px){ .rs-card { grid-template-columns: 1fr; } .rs-card img { max-width: 220px; margin: 0 auto; } }
 </style>
 </head>
+<style>
+/* Resources cards on phones, Nov 29 2026 */
+@media(max-width:700px){
+ .rs-body{padding:3.5rem 1.1rem 5rem}
+ .rs-card{grid-template-columns:92px 1fr!important;gap:.4rem 1rem!important;padding:1.3rem 1.15rem!important;align-items:start!important}
+ .rs-card>a{grid-row:1;grid-column:1}
+ .rs-card img{max-width:none!important;margin:0!important}
+ .rs-card>div{display:contents}
+ .rs-card h2{grid-column:2;grid-row:1;align-self:center;font-size:1.22rem!important;margin:0!important;line-height:1.2}
+ .rs-card p{grid-column:1/-1;font-size:.88rem!important;line-height:1.65!important;margin:.7rem 0 .5rem!important}
+ .rs-card .rs-cta{grid-column:1/-1;justify-self:start}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 <nav>
   <a href="./" class="nav-logo">
@@ -121,13 +135,15 @@
           <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;margin-bottom:0.8rem;">Andrew Mioni on the fundamentals of worship beneath the liturgy debates &mdash; with a foreword by Andrew Likoudis.</p>
           <a href="https://enroutebooksandmedia.com/sacrificeofpraise/" target="_blank" rel="noopener" style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px;">En Route Books &rsaquo;</a>
         </div>
-        <div style="background:#fff;border:1px solid rgba(200,169,110,0.35);border-top:3px solid var(--gold);padding:1.5rem;text-align:center;display:flex;flex-direction:column;justify-content:center;">
-          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--navy);margin-bottom:0.4rem;">Coming Soon</h3>
-          <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;">A new book by <strong>Gary Campbell</strong>, a former priest of the Society of St. Pius X, edited and introduced by Andrew Likoudis. Details will appear here when it arrives.</p>
+<div style="background:#fff;border:1px solid rgba(200,169,110,0.35);border-top:3px solid var(--gold);padding:1.5rem;text-align:center;">
+          <a href="https://enroutebooksandmedia.com/thealtarofgod/" target="_blank" rel="noopener"><img src="guides/where-to-turn/altar-of-god.jpg" alt="I Will Go Unto the Altar of God by Fr. Gary Campbell" style="height:220px;width:auto;margin:0 auto 1rem;display:block;box-shadow:0 4px 14px rgba(14,27,46,0.15);"></a>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--navy);margin-bottom:0.4rem;"><a href="https://enroutebooksandmedia.com/thealtarofgod/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">I Will Go Unto the Altar of God</a></h3>
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;margin-bottom:0.8rem;">Fr. Gary Campbell, a former priest of the Society of St. Pius X, answers traditionalist objections to the Mass of Paul VI. Edited, with a preface, by Andrew Likoudis.</p>
+          <a href="https://enroutebooksandmedia.com/thealtarofgod/" target="_blank" rel="noopener" style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--navy);text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:2px;">En Route Books &rsaquo;</a>
         </div>
       </div>
     </div>
-    <style>@media(max-width:720px){.rs-notable{grid-template-columns:1fr !important;}}</style>
+    <style>@media(max-width:720px){.rs-notable{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:.75rem!important}.rs-notable>div{padding:1rem .8rem!important}.rs-notable img{height:150px!important}}</style>
 
     <div class="rs-section">
       <span class="rs-label">From the Foundation</span>
@@ -154,7 +170,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 <script src="main.js?v=20261127"></script>
 </body>

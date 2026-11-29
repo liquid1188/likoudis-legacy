@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -31,7 +32,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <meta name="description" content="Essays by James Likoudis on Catholic theology, ecumenism, liturgy, and the defense of the magisterium.">
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
 .essays-section{padding:5rem 2rem 8rem;background:var(--ivory)}
 .essays-inner{max-width:960px;margin:0 auto}
@@ -97,7 +98,8 @@
     </div>
     <div id="search-results" class="search-results"></div>
     <div id="tab-ui">
-      <div class="tabs"><button class="tab-btn active" data-tab="doctrine">Catholic Doctrine &amp; Faith <span class="tab-count">71</span></button>
+      <div class="tabs"><button class="tab-btn active" data-tab="all">All Essays <span class="tab-count"></span></button>
+      <button class="tab-btn" data-tab="doctrine">Catholic Doctrine &amp; Faith <span class="tab-count">71</span></button>
       <button class="tab-btn" data-tab="liturgy">Liturgy &amp; Discipline <span class="tab-count">16</span></button>
       <button class="tab-btn" data-tab="family">Family, Morals &amp; Education <span class="tab-count">33</span></button>
       <button class="tab-btn" data-tab="ecumenism">Ecumenism &amp; Orthodoxy <span class="tab-count">56</span></button>
@@ -108,7 +110,8 @@
       <button class="tab-btn" data-tab="marian">Marian Doctrine <span class="tab-count">8</span></button>
       </div>
       
-    <div class="tab-panel active" id="tab-doctrine">
+    <div class="tab-panel active" id="tab-all"><div class="essay-list" id="all-essays"></div></div>
+<div class="tab-panel" id="tab-doctrine">
       <div class="essay-list"><a href="essays/a-few-words-on-the-authentic-notion-of-church-authority" class="essay-row">
         <div class="essay-row-title">A Few Words On The Authentic Notion of Church Authority</div>
         <div class="essay-row-preview">By Dr. JAMES LIKOUDIS &quot; For a community based essentially on shared adherence to the Word of God and on the resulting certainty of living in the truth, authority for</div>
@@ -1576,6 +1579,8 @@
       </div>
     </div>
   </div>
+</div>
+</section>
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
@@ -1587,9 +1592,14 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 <script src="main.js?v=20261127"></script>
+<script>
+(function(){var seen=new Set(),rows=[];document.querySelectorAll('.tab-panel:not(#tab-all) a.essay-row').forEach(function(a){var h=a.getAttribute('href');if(seen.has(h))return;seen.add(h);rows.push(a.cloneNode(true))});
+rows.sort(function(a,b){var t=function(x){return x.querySelector('.essay-row-title').textContent.replace(/^[^A-Za-z0-9]+/,'').replace(/^(the|a|an) /i,'').toLowerCase()};return t(a).localeCompare(t(b))});
+var box=document.getElementById('all-essays');rows.forEach(function(r){box.appendChild(r)});})();
+</script>
 <script>
 /* Counts are derived from the rows actually present so a hand edit to a panel
    can never leave a stale number in the heading. */
@@ -1687,6 +1697,6 @@ searchInput.addEventListener('input', function(){
   }, 120);
 });
 </script>
-<script>(function(){var s=new Set();document.querySelectorAll('a.essay-row[href^="essays/"]').forEach(function(a){s.add(a.getAttribute("href"))});var c=document.getElementById("essayCount");if(c&&s.size)c.textContent=s.size})();</script>
+<script>(function(){var s=new Set();document.querySelectorAll('#all-essays a.essay-row').forEach(function(a){s.add(a.getAttribute("href"))});var c=document.getElementById("essayCount");if(c&&s.size)c.textContent=s.size})();</script>
 </body>
 </html>

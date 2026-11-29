@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -64,7 +65,7 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
   /* Prevent horizontal scroll on mobile */
   html {
@@ -1157,7 +1158,7 @@
 
 .project-card{padding:0 0 2.25rem;overflow:hidden}
 .project-card h3,.project-card p,.project-card .project-tag{margin-left:2rem;margin-right:2rem}
-.pc-img{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0b1626;border-bottom:1px solid rgba(200,169,110,.25)}
+.pc-img{display:block;width:100%;aspect-ratio:16/8;overflow:hidden;background:#0b1626;border-bottom:1px solid rgba(200,169,110,.25)}
 .pc-img img{display:block;width:100%;height:100%;object-fit:cover;opacity:.9;transition:transform .4s,opacity .3s}
 .project-card:hover .pc-img img{transform:scale(1.03);opacity:1}
 .pc-books{display:flex;align-items:flex-end;justify-content:center;gap:.6rem;padding:1.1rem 1rem 0;background:linear-gradient(180deg,#132339,#0b1626)}
@@ -1237,6 +1238,7 @@
 @media(prefers-reduced-motion:reduce){.gift-note{transition:none;transform:none}}
 </style>
 
+<style>@media(max-width:700px){.pc-img{aspect-ratio:16/7}}</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NAV -->
@@ -1286,8 +1288,8 @@
 <section class="projects on-dark">
   <div class="projects-inner">
     <div class="reveal">
-      <span class="section-label">Our Work</span>
-      <h2 class="section-title" style="color:var(--cream);">What the Foundation Is Doing Now</h2>
+      <span class="section-label">Now Underway</span>
+      <h2 class="section-title" style="color:var(--cream);">The Work at Hand</h2>
     </div>
     <div class="projects-grid">
       <a href="events" class="project-card reveal">
@@ -1315,7 +1317,7 @@
 
 <section class="lib-home on-light" aria-labelledby="lib-h">
  <div class="lib-inner">
-  <div class="lib-head reveal"><span class="section-label">Publications &amp; Research</span><h2 id="lib-h" class="section-title">The Library</h2><p>Books, essays, recordings, and photographs from the work of James Likoudis and the Foundation.</p></div>
+  <div class="lib-head reveal"><span class="section-label">Books and Archives</span><h2 id="lib-h" class="section-title">The Library</h2><p>Books, essays, recordings, and photographs from the work of James Likoudis and the Foundation.</p></div>
   <a class="lib-books reveal" href="books">
    <span class="lib-fan" aria-hidden="true"><img class="f-l" src="images/book-divine-primacy.jpg" alt="" width="517" height="800" loading="lazy"><img class="f-r" src="images/thepopethecouncilthemass.jpg" alt="" width="384" height="600" loading="lazy"><img class="f-c" src="images/book-ending-schism.jpg" alt="" width="878" height="1329" loading="lazy"></span>
    <span class="lib-ft"><span class="lib-k">Books &amp; Editions</span><strong>The works of James Likoudis, back in print</strong><span class="lib-d">New editions include <em>Ending the Byzantine Greek Schism</em>, with a foreword by Scott Hahn, alongside <em>The Divine Primacy of the Bishop of Rome</em> and <em>The Pope, the Council, and the Mass</em>.</span><span class="lib-go">Browse the books &rarr;</span></span>
@@ -1435,7 +1437,7 @@
   <div class="endorsements-inner">
     <div class="endorsements-header reveal">
       <img class="endorse-crest" src="images/archdiocese-baltimore-crest.png" alt="Coat of arms of Archbishop William E. Lori">
-      <span class="section-label">A Word of Support</span>
+      <span class="section-label">Letter of Support</span>
       <h2 class="section-title" style="color:var(--navy);">From the Archbishop of Baltimore</h2>
       <div class="divider center"></div>
     </div>
@@ -1490,10 +1492,10 @@
 <section class="legacy-voices">
   <div class="legacy-voices-inner">
     <div class="legacy-voices-header reveal">
-      <span class="section-label">Recognition</span>
-      <h2 class="section-title">Voices on the Legacy</h2>
+      <span class="section-label">Tributes</span>
+      <h2 class="section-title">Said of James Likoudis</h2>
       <div class="divider center"></div>
-      <p class="legacy-voices-sub">Cardinals, bishops, and scholars on the life and work of James Likoudis &mdash; the corpus the Foundation exists to steward.</p>
+      <p class="legacy-voices-sub">Cardinals, bishops, and scholars on his life and work.</p>
     </div>
     <div class="legacy-grid">
       <div class="legacy-card reveal">
@@ -1589,8 +1591,8 @@
 <section class="give-cta on-light" aria-labelledby="give-h">
   <div class="give-wrap reveal">
     <span class="section-label">Support the Foundation</span>
-    <h2 id="give-h" class="section-title">Honor the Legacy. Advance the Work.</h2>
-    <p class="give-lede">Gifts support <em>The Kydones Review</em>, the Fellows Program and microgrants, new editions of James Likoudis&rsquo;s work, and, in time, an endowed academic chair.</p>
+    <h2 id="give-h" class="section-title">Fund the Next Issue and the Next Fellow</h2>
+    <p class="give-lede">Gifts go first to <em>The Kydones Review</em>, then to the Fellows Program and microgrants. In time they will fund a Foundation conference and an endowed chair. <a href="donate#priorities">See our priorities</a>.</p>
     <div class="give-methods">
         <a href="https://donate.stripe.com/8x200beyMgHugS84Xla3u00" class="give-method" target="_blank">
           <div class="give-method-circle"><img src="https://likoudislegacy.com/images/pay-stripe.svg" alt="Stripe"></div>
@@ -1606,7 +1608,7 @@
         </a>
       </div>
     <a href="donate" class="btn-primary give-main">Make a Gift Today</a>
-    <p class="give-fine">The Likoudis Legacy Foundation is a 501(c)(3) nonprofit, <span class="nowrap">EIN 99-3126276</span>. Gifts are tax-deductible to the extent permitted by law. To give stock or make a planned gift, write to <a href="mailto:alikoudis@likoudislegacy.com">alikoudis@likoudislegacy.com</a>.</p>
+    <p class="give-fine">The Likoudis Legacy Foundation is a 501(c)(3) nonprofit, <span class="nowrap ein">EIN 99-3126276</span>. Gifts are tax-deductible to the extent permitted by law. To give stock or make a planned gift, write to <a href="mailto:alikoudis@likoudislegacy.com">alikoudis@likoudislegacy.com</a>.</p>
   </div>
 </section>
 
@@ -1616,8 +1618,8 @@
   <div class="email-capture-inner reveal">
     <div class="email-capture-text">
       <span class="section-label">Stay Connected</span>
-      <h2 class="section-title" style="color:var(--cream);">The LLF<br><em>Newsletter</em></h2>
-      <p>Scholarship, events, and fellows updates — delivered one to two times per month. No noise, no filler.</p>
+      <h2 class="section-title" style="color:var(--cream);">The LLF <em>Newsletter</em></h2>
+      <p>Scholarship, events, and fellows updates, one or two emails a month.</p>
       <ul class="capture-bullets">
         <li>Conference &amp; event announcements</li>
         <li>New publications &amp; essays</li>
@@ -1641,7 +1643,7 @@
           <span class="capture-submit-arrow">→</span>
         </button>
       </form>
-      <p class="capture-disclaimer">No spam. Unsubscribe anytime.</p>
+      <p class="capture-disclaimer">Unsubscribe anytime.</p>
       <div class="capture-success" id="capture-success" style="display:none;">
         <span style="color:var(--gold);font-size:1.1rem;">✓</span>&ensp;You're subscribed. Welcome.
       </div>
@@ -1851,7 +1853,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 
 <script>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="format-detection" content="telephone=no">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HVP4VGW4G5"></script>
   <script>
@@ -30,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css?v=20261129a">
+<link rel="stylesheet" href="style.css?v=20261129b">
 <style>
   html, body { overflow-x: hidden !important; max-width: 100%; }
   img, video, iframe { max-width: 100% !important; }
@@ -66,6 +67,18 @@
 @media(max-width:900px){ .packages-grid{grid-template-columns:1fr;} .approach-inner{grid-template-columns:1fr;gap:3rem;} }
 </style>
 </head>
+<style>
+/* booking section fits phones, Nov 29 2026 */
+.book-grid input,.book-grid select,.book-grid textarea{min-width:0;width:100%;box-sizing:border-box}
+@media(max-width:820px){
+ .book-grid{grid-template-columns:minmax(0,1fr)!important;gap:2rem!important}
+ .book-grid>*{min-width:0}
+ .book-topics{display:grid!important;grid-template-columns:1fr 1fr;gap:.5rem .9rem!important;margin-top:1rem!important}
+ .book-topics>div{gap:.45rem!important}
+ .book-topics p{font-size:.78rem!important;line-height:1.45!important}
+ .book-grid form>div[style*="grid-template-columns:1fr 1fr"]{gap:.6rem!important}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <nav>
@@ -93,7 +106,7 @@
 <section class="consulting-intro on-light">
   <div class="consulting-inner reveal">
     <span class="section-label">Our Approach</span>
-    <h2 class="section-title" style="color:var(--navy);">Where Academic Rigor Meets Pastoral Sensitivity</h2>
+    <h2 class="section-title" style="color:var(--navy);">Scholarship in Service of Pastoral Care</h2>
     <div class="divider"></div>
     <p>At the Likoudis Legacy Foundation, we combine a commitment to dynamic Catholicity with combined decades of expertise in general theology, canon law, pastoral theology, magisterial studies, and interreligious dialogue to offer you personalized guidance.</p>
     <p>Whether you're seeking insights into ecumenism, grappling with challenges related to radical traditionalism, or exploring broader theological reflection, our consulting services are here to support your journey.</p>
@@ -106,7 +119,7 @@
   <div class="container">
     <div class="reveal" style="text-align:center;">
       <span class="section-label">Consultation Packages</span>
-      <h2 class="section-title" style="color:var(--cream);">Choose Your Session</h2>
+      <h2 class="section-title" style="color:var(--cream);">Three Ways to Begin</h2>
       <div class="divider center"></div>
     </div>
     <div class="packages-grid">
@@ -185,12 +198,12 @@
 
 <!-- BOOKING FORM -->
 <section class="cta-band on-dark" id="book">
-  <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start;">
+  <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1.5fr;gap:5rem;align-items:start;" class="book-grid">
     <div class="reveal">
       <span class="section-label">Book a Session</span>
-      <h2 class="section-title" style="color:var(--cream);">Start the Conversation</h2>
+      <h2 class="section-title" style="color:var(--cream);">Request a Session</h2>
       <p style="color:rgba(244,237,224,0.6);line-height:1.85;margin:1.5rem 0;font-size:0.92rem;">Tell us briefly what you're working on. All submissions are reviewed personally and you'll hear back within 3–5 business days.</p>
-      <div style="display:flex;flex-direction:column;gap:1rem;margin-top:2rem;">
+      <div class="book-topics" style="display:flex;flex-direction:column;gap:1rem;margin-top:2rem;">
         <div style="display:flex;gap:1rem;align-items:flex-start;"><span style="color:var(--gold);font-size:0.7rem;margin-top:3px;opacity:0.7;">—</span><p style="font-size:0.82rem;color:rgba(244,237,224,0.5);line-height:1.7;">Ecumenism &amp; Catholic-Orthodox dialogue</p></div>
         <div style="display:flex;gap:1rem;align-items:flex-start;"><span style="color:var(--gold);font-size:0.7rem;margin-top:3px;opacity:0.7;">—</span><p style="font-size:0.82rem;color:rgba(244,237,224,0.5);line-height:1.7;">Magisterial authority &amp; doctrinal development</p></div>
         <div style="display:flex;gap:1rem;align-items:flex-start;"><span style="color:var(--gold);font-size:0.7rem;margin-top:3px;opacity:0.7;">—</span><p style="font-size:0.82rem;color:rgba(244,237,224,0.5);line-height:1.7;">Nonprofit governance &amp; editorial strategy</p></div>
@@ -243,7 +256,7 @@
   <div id="capture-success" style="display:none;color:var(--gold, #c8a96e);margin-top:0.75rem;">
     <span style="font-size:1.1rem;">✓</span>&ensp;You're subscribed. Welcome.
   </div>
-  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">No spam. Unsubscribe anytime.</p>
+  <p style="font-size:0.7rem;color:rgba(244,237,224,0.4);margin-top:0.75rem;">Unsubscribe anytime.</p>
 </section>
 <script>
 (function(){
@@ -287,7 +300,7 @@
     <div class="footer-col"><h4>Publications</h4><ul><li><a href="resources">Resources</a></li><li><a href="kydones">The Kydones Review</a></li><li><a href="essays">Essay Archive</a></li><li><a href="videos">Video Archive</a></li><li><a href="photos">Photo Archive</a></li><li><a href="books">Books</a></li></ul></div>
     <div class="footer-col"><h4>Support</h4><ul><li><a href="donate">Give</a></li><li><a href="get-involved">Get Involved</a></li><li><a href="consulting">Consulting</a></li><li><a href="https://www.patreon.com/user?u=34254725" target="_blank" rel="noopener">Patreon</a></li></ul></div>
   </div>
-  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
+  <div class="footer-bottom"><p>&copy; 2026 Likoudis Legacy Foundation &middot; <span class="nowrap">501(c)(3) nonprofit</span> &middot; <span class="nowrap ein">EIN 99-3126276</span> &middot; <span class="nowrap">Site by <a href="https://lickitysplitweb.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Lickity Split Web Design</a></span></p><div class="footer-social"><a href="https://twitter.com/LikoudisLegacy" target="_blank" rel="noopener" title="X / Twitter">&#120143;</a><a href="https://www.linkedin.com/in/andrewlikoudis/" target="_blank" rel="noopener" title="LinkedIn" style="font-size:0.75rem;font-weight:600;letter-spacing:0.04em;">in</a><a href="https://traditionandrenewal.substack.com" target="_blank" rel="noopener" title="T&amp;R Substack" style="font-family:Cormorant Garamond,serif;font-style:italic;font-size:0.75rem;letter-spacing:0.05em;">T&amp;R</a><a href="https://andrewlikoudis.com" target="_blank" rel="noopener" title="Andrew Likoudis" style="font-family:Cormorant Garamond,serif;font-size:0.75rem;letter-spacing:0.04em;">AL</a></div></div>
 </footer>
 <script src="main.js?v=20261127"></script>
 </body>

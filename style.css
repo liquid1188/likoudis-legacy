@@ -609,3 +609,19 @@ footer { padding: 3rem 2rem 1.75rem; }
 .nowrap{white-space:nowrap}
 .footer-col{justify-self:center}
 @media (max-width:900px){.footer-inner{grid-template-columns:repeat(3,minmax(0,1fr))!important}.footer-col{justify-self:stretch;text-align:center}.footer-bottom p{line-height:1.7}}
+
+/* Balanced line breaks, Nov 29 2026 */
+h1,h2,h3,h4,h5,.eyebrow,.section-label,figcaption,blockquote,.subtitle,.page-header p,.lead,.vgroup-sub,.hero-sub,.tagline{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+[class*="title"],[class*="label"],[class*="eyebrow"],[class*="kicker"],[class*="name"],[class*="-h"],li,figcaption,.btn-primary,.btn-outline{text-wrap:balance}
+/* Library logos four to a row on phones, Nov 29 2026 */
+@media(max-width:700px){
+ body .libraries-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:1.1rem .4rem!important}
+ body .libraries-grid .lib-item{padding:.4rem .1rem!important;min-width:0}
+ body .libraries-grid img{width:46px!important;height:46px!important}
+ body .libraries-grid .lib-name{font-size:.58rem!important;line-height:1.3;letter-spacing:.02em}
+}
+/* EIN: never a phone link; tan on dark grounds, Nov 29 2026 */
+a[href^="tel"],a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important}
+.ein{color:inherit}
+footer .ein,.on-dark .ein,[class*="navy"] .ein{color:var(--gold)}
