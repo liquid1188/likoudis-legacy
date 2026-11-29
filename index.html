@@ -468,7 +468,7 @@
 <div class="gift-note" id="giftNote" role="status" aria-live="polite" hidden><span class="gn-mark" aria-hidden="true">&#10022;</span><span class="gn-text"><strong id="gnName"></strong><span id="gnTier"></span></span><a class="gn-give" href="donate">Give</a><button type="button" class="gn-x" aria-label="Hide these notes">&times;</button></div>
 <script>
 (function(){
-  var people=[["Alice","gave $1,000"],["Liz","gave $1,000"],["Ben","gave $500"],["Philip","gave $100"],["Pauline","gave $100"],["Joseph","gave $100"],["Will","gave $100"],["Todd","gave $100"],["Colin","made a gift"],["Jon","made a gift"],["Robert","made a gift"],["Raymond","made a gift"],["A friend of the Foundation","made a gift"]];
+  var people=[["Alice","gave $1,000"],["Liz","gave $1,000"],["Ben","gave $500"],["Philip","gave $100"],["Pauline","gave $100"],["Joseph","gave $100"],["Will","gave $100"],["Todd","gave $100"],["Colin","gave $100"],["Jon","gave $50"],["Robert","gave $30"],["Raymond","gave $500"],["A friend of the Foundation","made a gift"]];
   var el=document.getElementById('giftNote'); if(!el) return;
   try{ if(sessionStorage.getItem('llfGiftNotes')==='off') return; }catch(e){}
   try{ if(sessionStorage.getItem('llfGiftSeen')) return; }catch(e){}
