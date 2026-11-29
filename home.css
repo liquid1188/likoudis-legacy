@@ -1590,3 +1590,16 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 }
 .rc-cap{font-size:clamp(1rem,4.9cqi,1.2rem)!important;color:#ead9b0!important;line-height:1.35!important}
 .rc-in{gap:.85rem!important}
+/* Kydones card: lighter frame, wider, more compact (desktop) */
+@media(min-width:901px){
+.kyd-feat{padding-top:36px!important;padding-bottom:36px!important}
+.kyd-inner{max-width:1240px!important;box-shadow:none!important;border:1px solid rgba(200,169,110,.28)!important;padding:1.75rem 2.5rem!important;grid-template-columns:minmax(0,25fr) minmax(0,75fr)!important;gap:2.75rem!important}
+.kyd-fig{max-width:250px!important;padding:7px!important}
+.kyd-title{font-size:clamp(2.4rem,4vw,3.3rem)!important}
+.kyd-copy>.section-label{margin-bottom:0}
+.kyd-status{margin:.7rem 0 .9rem!important}
+.kyd-copy>p:not(.kyd-status){margin-bottom:.55rem!important}
+.kyd-facts{margin-top:1rem!important}
+.kyd-facts div{padding:.7rem 0!important}
+.kyd-ctas{margin-top:1.1rem!important}
+}
