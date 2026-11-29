@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
           '<img src="/images/kydones-portrait.jpg" alt="Demetrios Kydones" loading="lazy">' +
         '</div>' +
         '<div class="llf-promo-body">' +
-          '<p class="llf-promo-eyebrow">GivingTuesday \u00B7 December 1</p>' +
+          '<p class="llf-promo-eyebrow">Giving Tuesday \u00B7 December 1</p>' +
           '<h3 class="llf-promo-title">Help us raise $5,000</h3>' +
           '<p class="llf-promo-sub">To launch The Kydones Review, fund research micro-grants, and launch the Peter and Paul Lecture.</p>' +
           '<div class="llf-promo-actions">' +
