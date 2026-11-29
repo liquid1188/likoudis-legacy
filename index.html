@@ -1288,6 +1288,25 @@
 .tr-s{white-space:nowrap}
 @media(max-width:520px){.tr-t{font-size:1.32rem;letter-spacing:.06em}.tr-s{font-size:.8rem}.tr-s b{margin:0 .15em}.tr-in{padding:1.1rem .5rem 1rem}}
 </style>
+<style>
+/* Kydones as one card, Nov 29 2026 */
+.kyd-inner{background:#fff;border:1px solid rgba(200,169,110,.4);padding:2.5rem 2.75rem;box-shadow:0 18px 40px -28px rgba(13,27,42,.35)}
+.kyd-copy>p:not(.kyd-status){font-size:1.05rem}
+@media(max-width:900px){
+ .kyd-feat{padding:3rem 1rem!important}
+ .kyd-inner{display:grid!important;grid-template-columns:38% minmax(0,1fr)!important;column-gap:1rem!important;row-gap:0!important;align-items:start!important;padding:1.25rem 1.1rem 1.6rem}
+ .kyd-copy{display:contents}
+ .kyd-fig{grid-column:1;grid-row:1/4;max-width:none!important;margin:0!important;padding:5px!important;align-self:start}
+ .kyd-fig figcaption{font-size:.62rem;margin-top:.35rem}
+ .kyd-copy>.section-label{grid-column:2;grid-row:1;font-size:.62rem!important;margin:0 0 .3rem}
+ .kyd-title{grid-column:2;grid-row:2;font-size:2rem!important;margin:0!important;line-height:1.02}
+ .kyd-status{grid-column:2;grid-row:3;justify-self:start;align-self:start;margin:.7rem 0 0!important;font-size:.6rem!important;padding:.3rem .55rem!important}
+ .kyd-copy>p:not(.kyd-status),.kyd-facts,.kyd-ctas{grid-column:1/-1}
+ .kyd-copy>p:not(.kyd-status){font-size:1rem;line-height:1.7;margin:1.1rem 0 0!important}
+ .kyd-copy>p:not(.kyd-status)~p:not(.kyd-status){margin-top:.8rem!important}
+ .kyd-ctas{margin-top:1.5rem!important;justify-content:center}
+}
+</style>
 <body><a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NAV -->
