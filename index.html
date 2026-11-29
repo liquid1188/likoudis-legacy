@@ -1847,11 +1847,12 @@
   var people=[["Alice","gave $1,000"],["Liz","gave $1,000"],["Ben","gave $500"],["Philip","gave $100"],["Pauline","gave $100"],["Joseph","gave $100"],["Will","gave $100"],["Todd","gave $100"],["Colin","made a gift"],["Jon","made a gift"],["Robert","made a gift"],["A friend of the Foundation","made a gift"]];
   var el=document.getElementById('giftNote'); if(!el) return;
   try{ if(sessionStorage.getItem('llfGiftNotes')==='off') return; }catch(e){}
+  try{ if(sessionStorage.getItem('llfGiftSeen')) return; }catch(e){}
   for(var i=people.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=people[i];people[i]=people[j];people[j]=t;}
   var n=0, shown=0, started=false, timer=null;
   function show(){ if(document.querySelector('.llf-promo-overlay')){timer=setTimeout(show,8000);return;}
     var p=people[n++%people.length]; document.getElementById('gnName').textContent=p[0]+' '+p[1]; document.getElementById('gnTier').textContent='to support the Foundation\u2019s work';
-    el.hidden=false; requestAnimationFrame(function(){el.classList.add('on');});
+    el.hidden=false; requestAnimationFrame(function(){el.classList.add('on');}); try{sessionStorage.setItem('llfGiftSeen','1');}catch(e){}
     setTimeout(function(){el.classList.remove('on'); setTimeout(function(){el.hidden=true;},400);},7000);
     if(++shown<3) timer=setTimeout(show,30000+Math.floor(Math.random()*15000)); }
   function begin(){ if(started) return; if(window.scrollY<window.innerHeight*0.8) return; started=true; timer=setTimeout(show,2500+Math.floor(Math.random()*4000)); }
