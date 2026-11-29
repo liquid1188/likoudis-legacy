@@ -1566,3 +1566,7 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 @media(max-width:700px){.pc-img{aspect-ratio:16/9}}
 @media(min-width:701px){.tr-ban{aspect-ratio:16/10;display:flex!important;flex-direction:column}.tr-ban .tr-in{flex:1;display:flex;flex-direction:column;justify-content:center}}
 @media(max-width:700px){.tr-ban{aspect-ratio:16/9;display:flex!important;flex-direction:column}.tr-ban .tr-in{flex:1;display:flex;flex-direction:column;justify-content:center}}
+
+/* Library fans: lift the covers so tilted corners clear the card headings */
+.lib-fan{margin-bottom:20px!important}
+@media(max-width:768px){.lib-fan{margin-bottom:16px!important}}
