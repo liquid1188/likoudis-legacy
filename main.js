@@ -179,7 +179,7 @@ document.addEventListener('DOMContentLoaded', () => {
         '</div>' +
         '<div class="llf-promo-body">' +
           '<p class="llf-promo-eyebrow">Giving Tuesday \u00B7 December 1</p>' +
-          '<h3 class="llf-promo-title">Help us raise $5,000</h3>' +
+          '<h3 class="llf-promo-title">Help us raise $10,000</h3>' +
           '<p class="llf-promo-sub">To launch The Kydones Review, fund research micro-grants, and launch the Peter and Paul Lecture.</p>' +
           '<div class="llf-promo-actions">' +
             '<a class="llf-promo-btn llf-promo-btn-gold" href="/givingtuesday">See the Campaign</a>' +
