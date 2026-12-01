@@ -49,6 +49,8 @@
   transition: border-color 0.2s, transform 0.2s;
 }
 .package-card.featured { border-color: var(--gold); }
+.package-card { display: flex; flex-direction: column; }
+.package-card p { margin-bottom: 1.5rem; }
 .package-card:hover { transform: translateY(-4px); }
 .package-price { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; color: var(--gold); font-weight: 300; line-height: 1; }
 .package-duration { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(244,237,224,0.65); margin-top: 2px; }
@@ -130,6 +132,7 @@
         <div class="package-duration">20-minute discovery call</div>
         <h3>Discovery Call</h3>
         <p>A brief, no-obligation conversation to understand your question or project, determine whether we are the right fit, and recommend the most useful path forward.</p>
+        <a href="#book" class="btn-primary package-book" style="color:var(--navy);margin-top:auto;align-self:flex-start;" data-session="Discovery — free / 20 min">Book</a>
       </div>
       <div class="package-card featured reveal reveal-delay-1">
         <div class="package-badge">Most Popular</div>
@@ -137,7 +140,7 @@
         <div class="package-duration">60 minutes</div>
         <h3>Standard Consultation</h3>
         <p>A focused one-on-one session delving into your questions in detail — ecumenism, radical traditionalism, magisterial authority, or pastoral theology — with personalized recommendations and follow-up resources.</p>
-        <a href="https://buy.stripe.com/8x200b9es4YM45mahFa3u0h" target="_blank" class="btn-primary" style="color:var(--navy);margin-top:1.25rem;display:inline-block;">Book &amp; Pay — $150</a>
+        <a href="https://buy.stripe.com/8x200b9es4YM45mahFa3u0h" target="_blank" rel="noopener" class="btn-primary package-book" style="color:var(--navy);margin-top:auto;align-self:flex-start;">Book</a>
       </div>
       <div class="package-card reveal reveal-delay-2">
         <div class="package-badge">Best Value</div>
@@ -145,6 +148,7 @@
         <div class="package-duration">Scoped engagements &amp; retainers</div>
         <h3>Project &amp; Institutional Advisory</h3>
         <p>For parishes, publishers, and nonprofits: manuscript and theological review, parish workshops and adult-formation series, nonprofit formation and governance, and ongoing editorial or advisory retainers. Scoped and quoted after a discovery call.</p>
+        <a href="#book" class="btn-primary package-book" style="color:var(--navy);margin-top:auto;align-self:flex-start;" data-session="Advisory — from $500">Book</a>
       </div>
     </div>
     <div style="text-align:center;margin-top:2.5rem;">
@@ -310,5 +314,8 @@ if(on){set(true);b.hidden=false}else if(Math.min(screen.width,window.innerWidth)
 b.addEventListener('click',function(){on=!on;try{localStorage.setItem(k,on?'1':'0')}catch(e){}set(on)});})();</script>
 </footer>
 <script src="main.js?v=20261130a"></script>
+<script>
+document.querySelectorAll('.package-book[data-session]').forEach(function(a){a.addEventListener('click',function(){var s=document.querySelector('select[name="session_type"]');if(s)s.value=a.dataset.session;});});
+</script>
 </body>
 </html>
