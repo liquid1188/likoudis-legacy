@@ -1641,3 +1641,15 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .purpose-pillars>.why-lead{font-size:.95rem;color:var(--muted);line-height:1.85;margin:0 0 2rem;padding-bottom:1.75rem;border-bottom:1px solid rgba(200,169,110,.45)}
 @media(min-width:769px){.hero-compact .hero-sub{font-size:clamp(1.25rem,2vw,1.5rem)!important}.hero-compact .hero-motto{font-size:clamp(1.05rem,1.5vw,1.22rem)!important}}
 .purpose-left>p.why-legacy{margin-top:1.1rem}
+
+/* Kydones card with the Deesis mosaic, Dec 21 2026 */
+@media(min-width:901px){
+.kyd-inner-wide{grid-template-columns:minmax(0,44fr) minmax(0,56fr)!important}
+.kyd-inner-wide .kyd-fig{max-width:none!important;justify-self:stretch!important}
+}
+@media(max-width:900px){
+.kyd-inner-wide .kyd-fig{grid-column:1/-1!important;grid-row:1!important}
+.kyd-inner-wide .kyd-copy>.section-label{grid-column:1/-1!important;grid-row:2!important;margin-top:1rem!important}
+.kyd-inner-wide .kyd-title{grid-column:1/-1!important;grid-row:3!important}
+.kyd-inner-wide .kyd-status{grid-column:1/-1!important;grid-row:4!important}
+}
