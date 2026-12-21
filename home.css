@@ -1642,14 +1642,41 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 @media(min-width:769px){.hero-compact .hero-sub{font-size:clamp(1.25rem,2vw,1.5rem)!important}.hero-compact .hero-motto{font-size:clamp(1.05rem,1.5vw,1.22rem)!important}}
 .purpose-left>p.why-legacy{margin-top:1.1rem}
 
-/* Kydones card with the Deesis mosaic, Dec 21 2026 */
-@media(min-width:901px){
-.kyd-inner-wide{grid-template-columns:minmax(0,44fr) minmax(0,56fr)!important}
-.kyd-inner-wide .kyd-fig{max-width:none!important;justify-self:stretch!important}
-}
+/* Kydones card as a banner with the text underneath, Dec 21 2026 */
+.kr-card{max-width:1240px;margin:0 auto;background:#fff;border:1px solid rgba(200,169,110,.28)}
+.kr-band{margin:0;position:relative}
+.kr-band img{display:block;width:100%;height:auto;aspect-ratio:3.4/1;object-fit:cover;object-position:center 32%}
+.kr-band figcaption{position:absolute;right:0;bottom:0;background:rgba(14,27,46,.78);color:rgba(244,237,224,.92);font-size:.68rem;letter-spacing:.06em;padding:.3rem .7rem}
+.kr-body{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);gap:3.25rem;padding:2rem 2.5rem 2.25rem;align-items:start}
+.kr-title{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.4rem,4vw,3.3rem);line-height:1;color:var(--navy);margin:.5rem 0 0;white-space:nowrap}
+.kr-status{display:inline-block;margin:.9rem 0 0;padding:.35rem .8rem;border:1px solid var(--gold);color:var(--gold);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+.kr-facts{margin:1.4rem 0 0;border-top:1px solid rgba(200,169,110,.6)}
+.kr-facts div{padding:.7rem 0;border-bottom:1px solid rgba(200,169,110,.35)}
+.kr-facts dt{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink,#866628)}
+.kr-facts dd{margin:.3rem 0 0;font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.25;color:var(--navy)}
+.kr-text p:not(.kyd-give){color:var(--muted);line-height:1.75;margin:0 0 .8rem;font-size:1.05rem}
+.kr-ctas{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:1.4rem}
+.kr-ctas .btn-ghost{color:var(--navy);border-color:var(--navy)}
 @media(max-width:900px){
-.kyd-inner-wide .kyd-fig{grid-column:1/-1!important;grid-row:1!important}
-.kyd-inner-wide .kyd-copy>.section-label{grid-column:1/-1!important;grid-row:2!important;margin-top:1rem!important}
-.kyd-inner-wide .kyd-title{grid-column:1/-1!important;grid-row:3!important}
-.kyd-inner-wide .kyd-status{grid-column:1/-1!important;grid-row:4!important}
+.kr-body{display:flex;flex-direction:column;gap:0;padding:1.25rem 1.1rem 1.6rem}
+.kr-head,.kr-text{display:contents}
+.kr-band img{aspect-ratio:2.63/1}
+.kr-body .section-label{order:1}.kr-title{order:2;font-size:2rem}.kr-status{order:3;align-self:flex-start}
+.kr-text p:not(.kyd-give){order:4;margin:1rem 0 0;font-size:1rem;line-height:1.7}
+.kr-facts{order:5;margin-top:1.25rem}.kr-ctas{order:6;justify-content:center}.kr-text .kyd-give{order:7;text-align:center!important}
+}
+
+/* Desktop hero with the window on the right and the headline on the left, Dec 21 2026. Phones keep the centered layout. */
+.hero-d-eyebrow,.hero-d-head{display:none}
+@media(min-width:1000px){
+.hero-compact{align-items:flex-start!important;text-align:left!important;justify-content:center!important;min-height:640px!important;padding:calc(72px + 4.5rem) max(2.75rem,calc((100vw - 1240px)/2)) 4.5rem!important}
+.hero-compact .hero-logo-wrap,.hero-compact .hero-sub,.hero-compact .hero-ring,.hero-compact .hero-calm,.hero-compact .hero-shade{display:none!important}
+.hero-compact h1{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:0!important}
+.hero-compact .hero-window{left:auto;right:0;width:60%;background-size:auto 135%;background-position:100% 45%;filter:saturate(1.2) contrast(1.04) brightness(.95);-webkit-mask-image:linear-gradient(to left,#000 0,#000 250px,rgba(0,0,0,.7) 380px,rgba(0,0,0,.25) 500px,transparent 580px);mask-image:linear-gradient(to left,#000 0,#000 250px,rgba(0,0,0,.7) 380px,rgba(0,0,0,.25) 500px,transparent 580px)}
+.hero-d-eyebrow{display:flex;align-items:center;gap:.9rem;margin:0 0 1.5rem;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);animation:fadeUp 1s .1s ease both}
+.hero-d-eyebrow::before{content:'';width:44px;height:1px;background:var(--gold)}
+.hero-d-head{display:block;margin:0 0 1.5rem;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(3.8rem,6.2vw,5.6rem);line-height:1.02;letter-spacing:-.01em;color:var(--cream);animation:fadeUp 1s .2s ease both}
+.hero-d-head em{font-style:italic;color:var(--gold-light)}
+.hero-compact .hero-motto{margin-bottom:2.2rem!important}
+.hero-compact .hero-buttons{justify-content:flex-start!important;margin-top:0!important}
 }
