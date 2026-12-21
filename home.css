@@ -1663,7 +1663,7 @@ nav{background:#0E1B2E;backdrop-filter:none;-webkit-backdrop-filter:none;border-
 .kr-band img{aspect-ratio:2.63/1}
 .kr-body .section-label{order:1}.kr-title{order:2;font-size:2rem}.kr-status{order:3;align-self:flex-start}
 .kr-text p:not(.kyd-give){order:4;margin:1rem 0 0;font-size:1rem;line-height:1.7}
-.kr-facts{order:5;margin-top:1.25rem}.kr-ctas{order:6;justify-content:center}.kr-text .kyd-give{order:7;text-align:center!important}
+.kr-facts{order:5;margin-top:1.25rem}.kr-ctas{order:6;justify-content:center}.kr-text .kyd-give{order:7;align-self:center;text-align:center!important}
 }
 
 /* Desktop hero with the window on the right and the headline on the left, Dec 21 2026. Phones keep the centered layout. */
