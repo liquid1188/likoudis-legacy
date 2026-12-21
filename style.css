@@ -645,3 +645,23 @@ footer{margin-bottom:0}
 .lib-fan .f-l{transform:rotate(-7deg) translateZ(0)}
 .lib-fan .f-r{transform:rotate(7deg) translateZ(0)}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* Essay pages: light heading, byline with publication, Cite panel. Dec 21 2026 */
+.essay-header.essay-header-v2{background:var(--ivory);padding:calc(72px + 3rem) 2rem 0;text-align:left}
+.essay-header-v2>*{max-width:656px;margin-left:auto;margin-right:auto}
+.essay-header-v2 .essay-back{display:block;margin-bottom:0}
+.essay-header.essay-header-v2 h1{color:var(--navy);font-size:clamp(2.1rem,4.6vw,3.2rem);font-weight:500;line-height:1.1;max-width:656px;margin:1.1rem auto 1.5rem;text-wrap:balance}
+.essay-byline{display:flex;align-items:center;gap:.8rem;padding-bottom:1.35rem;border-bottom:1px solid rgba(200,169,110,.6)}
+.essay-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.essay-meta{display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.essay-author{font-weight:600;font-size:.98rem;color:var(--navy)}
+.essay-pub{font-size:.88rem;color:var(--muted)}
+.essay-cite-btn,.essay-cite-copy{background:none;border:1px solid rgba(14,27,46,.4);color:var(--navy);font:inherit;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .85rem;cursor:pointer;border-radius:0}
+.essay-cite-btn{margin-left:auto;flex-shrink:0}
+.essay-cite-btn:hover,.essay-cite-btn[aria-expanded="true"],.essay-cite-copy:hover{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.essay-cite-btn:focus-visible,.essay-cite-copy:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.essay-cite-panel{margin-top:1rem;padding:1rem 1.1rem;background:#fff;border:1px solid rgba(200,169,110,.5)}
+.essay-cite-panel[hidden]{display:none}
+.essay-cite-text{font-size:.92rem;line-height:1.6;color:#1c1c1c;margin:0 0 .75rem;overflow-wrap:anywhere}
+.essay-header-v2+.essay-body{padding-top:2.25rem}
+@media(max-width:600px){.essay-header.essay-header-v2{padding-left:1rem;padding-right:1rem}}

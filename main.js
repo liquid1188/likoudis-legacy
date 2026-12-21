@@ -448,3 +448,17 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+/* Essay Cite panel: show the citation and copy it */
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.essay-cite-btn');
+    if(b){var p=document.getElementById('essay-cite-panel');if(!p)return;var open=p.hasAttribute('hidden');if(open){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}b.setAttribute('aria-expanded',open?'true':'false');return;}
+    var c=e.target.closest&&e.target.closest('.essay-cite-copy');
+    if(c){var t=document.querySelector('.essay-cite-text');if(!t)return;var s=t.textContent;
+      var done=function(){var o=c.textContent;c.textContent='Copied';setTimeout(function(){c.textContent=o;},1800);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){fallback();});}else{fallback();}
+      function fallback(){var a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done();}catch(x){}document.body.removeChild(a);}
+    }
+  });
+})();
