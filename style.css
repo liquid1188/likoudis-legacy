@@ -662,6 +662,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .essay-cite-btn:focus-visible,.essay-cite-copy:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .essay-cite-panel{margin-top:1rem;padding:1rem 1.1rem;background:#fff;border:1px solid rgba(200,169,110,.5)}
 .essay-cite-panel[hidden]{display:none}
+.essay-cite-label{display:block;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink,#866628);margin-bottom:.45rem}
 .essay-cite-text{font-size:.92rem;line-height:1.6;color:#1c1c1c;margin:0 0 .75rem;overflow-wrap:anywhere}
 .essay-header-v2+.essay-body{padding-top:2.25rem}
 @media(max-width:600px){.essay-header.essay-header-v2{padding-left:1rem;padding-right:1rem}}

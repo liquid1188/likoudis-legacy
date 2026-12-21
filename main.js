@@ -449,16 +449,21 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 
-/* Essay Cite panel: show the citation and copy it */
+/* Essay Cite panel: show the citation (Chicago, 18th edition) and copy it */
 (function(){
+  function fill(){var s=document.querySelector('.essay-cite-accessed');if(s&&!s.textContent){var d=new Date();var m=['January','February','March','April','May','June','July','August','September','October','November','December'];s.textContent='Accessed '+m[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear()+'. ';}}
   document.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('.essay-cite-btn');
-    if(b){var p=document.getElementById('essay-cite-panel');if(!p)return;var open=p.hasAttribute('hidden');if(open){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}b.setAttribute('aria-expanded',open?'true':'false');return;}
+    if(b){var p=document.getElementById('essay-cite-panel');if(!p)return;var open=p.hasAttribute('hidden');fill();if(open){p.removeAttribute('hidden');}else{p.setAttribute('hidden','');}b.setAttribute('aria-expanded',open?'true':'false');return;}
     var c=e.target.closest&&e.target.closest('.essay-cite-copy');
-    if(c){var t=document.querySelector('.essay-cite-text');if(!t)return;var s=t.textContent;
+    if(c){var t=document.querySelector('.essay-cite-text');if(!t)return;fill();var s=t.textContent,h=t.innerHTML;
       var done=function(){var o=c.textContent;c.textContent='Copied';setTimeout(function(){c.textContent=o;},1800);};
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,function(){fallback();});}else{fallback();}
-      function fallback(){var a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done();}catch(x){}document.body.removeChild(a);}
+      var fallback=function(){var a=document.createElement('textarea');a.value=s;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done();}catch(x){}document.body.removeChild(a);};
+      try{
+        if(navigator.clipboard&&window.ClipboardItem&&navigator.clipboard.write){navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([s],{type:'text/plain'}),'text/html':new Blob([h],{type:'text/html'})})]).then(done,function(){navigator.clipboard.writeText(s).then(done,fallback);});}
+        else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(done,fallback);}
+        else{fallback();}
+      }catch(x){fallback();}
     }
   });
 })();
