@@ -32,7 +32,7 @@ FOOTER = '''<footer>
   <div class="footer-inner">
     <div class="footer-brand">
       <a href="{P}./" aria-label="Likoudis Legacy Foundation home"><img src="{P}images/logo.png" alt="LLF Logo" style="display:block;"></a>
-      <p>A 501(c)(3) research and educational foundation dedicated to ecumenical scholarship, Christian unity, and the promotion of religious liberty worldwide.</p>
+      <p>A 501(c)(3) research and educational foundation dedicated to ecumenical scholarship, Christian unity, interreligious dialogue, and the promotion of religious liberty worldwide.</p>
       <address>Est. 2023 &middot; Baltimore, MD</address>
     </div>
     <div class="footer-col"><h4>Foundation</h4><ul><li><a href="{P}about">About</a></li><li><a href="{P}james-likoudis">James Likoudis</a></li><li><a href="{P}team">Team</a></li><li><a href="{P}events">Events</a></li><li><a href="{P}fellows">Fellows Program</a></li><li><a href="{P}grants">Grants</a></li><li><a href="{P}bookclub">Book Club</a></li><li><a href="{P}contact">Contact</a></li><li><a href="https://andrewlikoudis.com" target="_blank" rel="noopener">Chairman&rsquo;s Site</a></li></ul></div>
